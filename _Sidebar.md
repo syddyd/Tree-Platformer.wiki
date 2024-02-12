@@ -1,4 +1,4 @@
 **Design Doc**
-* [Home] (https://github.com/syddyd/Tree-Platformer/wiki)
+* [Home](https://github.com/syddyd/Tree-Platformer/wiki)
 
 **Index**
