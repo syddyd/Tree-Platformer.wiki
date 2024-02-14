@@ -6,11 +6,13 @@ A 2D platformer Metroidvania where the player will journey through an society bu
 ## INPROGRESS: Design Pillars 
 - Sense of wonder and exploration
 - Atmospheric and lore-rich world
+    - Memorable NPCs
+    - Diverse enviroments and town network
+    - Gloomy and awe-inspiring vibe
 - Satisfying movement 
-- Memorable NPCs
 - Challenging boss fights and interesting enemies 
-- Diverse enviroments and town network
-- Level design 
+- Guided non-linearity
+- Utility gated exploration
 
 ##  References IN PROGRESS
 ### Hollow Knight 
@@ -21,3 +23,5 @@ Combat and boss fights
 Boss fights and designs 
 ### Spiritfarer 
 NPC interactions and population in towns 
+### Dead Cells
+Art and combat system
