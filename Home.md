@@ -1,7 +1,8 @@
 Welcome to the Tree-Metroidvania wiki!
 
 ## Game summary 
-A 2D platformer Metroidvania where the player will journey through an society built atop giant trees. Journey to the capital to deliver the news of the first tree falling in history, discover forest secrets, and fight creatures corrupted by disease 
+A 2D platformer Metroidvania where the player will journey through an society built atop giant trees. Journey to the capital to deliver the news of the fallen tree, explore the forest and cities, fight creatures corrupted by disease, make unlikey allies (or enemies), adn uncover the secrets that lay under the treetops. 
+
 ## INPROGRESS: Design Pillars 
 - Sense of wonder and exploration
 - Lore-rich world
@@ -10,7 +11,6 @@ A 2D platformer Metroidvania where the player will journey through an society bu
 - Challenging boss fights and interesting enemies 
 - Diverse enviroments and town network
 - Level design 
-
 
 ##  References IN PROGRESS
 ### Hollow Knight 
