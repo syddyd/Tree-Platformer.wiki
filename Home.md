@@ -25,4 +25,7 @@ Boss fights and designs
 ### Spiritfarer 
 NPC interactions and population in towns 
 ### Dead Cells
-Art and combat system
+Movement system
+### Inside
+Water level (very tense)
+
