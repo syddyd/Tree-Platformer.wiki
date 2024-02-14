@@ -2,9 +2,6 @@
 The bulk of the game takes place in a society that lives in large trees. In a later stage, the player will explore the bottom area of the tree as well. The society consists of a capital, and four satellite towns. It is from one of these smaller towns the player journey will begin. Along the journey between towns, the player will encounter several unique environments to explore. The bottom of the trees will be a gloomier, diseased area (possibility of lost city) 
 
 *note: figure out scale of characters to buildings to trees 
-
-# Areas
-The game takes place in three distinct areas, each with a separate feeling and presenting different challenges to the player. 
 ## Treetop
 This game takes place in the fantasy city [name]. This treetop society is ancient. It has a capital and satellite cities, which are all located in fairly different spots throughout the tree. This implies that there will be some mixing and gradiation between the three levels. This level is where we find our non-player characters and townspeople. The capital city will probably be in an intricately hollowed out trunk. 
     
