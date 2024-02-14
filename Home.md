@@ -14,6 +14,7 @@ A 2D platformer Metroidvania where the player will journey through an society bu
 - Guided non-linearity
     - Non-linear NPC questlines
 - Utility gated exploration
+- Any money spent on the project must be put on a spreadsheet
 
 ##  References IN PROGRESS
 ### Hollow Knight 
