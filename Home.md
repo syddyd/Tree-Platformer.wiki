@@ -1,6 +1,7 @@
 Welcome to the Tree-Metroidvania wiki!
 
-## TODO: Game summary 
+## Game summary 
+A 2D platformer Metroidvania where the player will journey through an society built atop giant trees. Journey to the capital to deliver the news of the first tree falling in history, discover forest secrets, and fight creatures corrupted by disease 
 ## INPROGRESS: Design Pillars 
 - Sense of wonder and exploration
 - Lore-rich world
@@ -13,4 +14,10 @@ Welcome to the Tree-Metroidvania wiki!
 
 ##  References IN PROGRESS
 ### Hollow Knight 
-Hollow Knight's combat, art, and ability upgrades inspires ours.
+Combat, movement,art pipeline, and ability upgrades
+### Blasphemous 
+Combat and boss fights
+### Cuphead
+Boss fights and designs 
+### Spiritfarer 
+NPC interactions and population in towns 
