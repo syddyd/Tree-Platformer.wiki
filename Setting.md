@@ -26,4 +26,14 @@ TODO: What makes this so different from the others? What is the source of the fa
 
 # Towns
 
+##Capital
+
+##Farming/Harvesting Town
+
+## Mining Town
+
+## Sun City
+
+## Mining City
+
 # Environments
