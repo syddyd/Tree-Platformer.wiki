@@ -11,6 +11,6 @@ Welcome to the Tree-Metroidvania wiki!
 - Level design 
 
 
-##  References TODO: Add more 
+##  References IN PROGRESS
 ### Hollow Knight 
 Hollow Knight's combat, art, and ability upgrades inspires ours.
