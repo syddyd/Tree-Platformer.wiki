@@ -1,5 +1,6 @@
 # Overview 
 The bulk of the game takes place in a society that lives in large trees. In a later stage, the player will explore the bottom area of the tree as well. The society consists of a capital, and four satellite towns. It is from one of these smaller towns the player journey will begin. Along the journey between towns, the player will encounter several unique environments to explore. The bottom of the trees will be a gloomier, diseased area (possibility of lost city) 
+
 *note: figure out scale of characters to buildings to trees 
 
 # Areas
