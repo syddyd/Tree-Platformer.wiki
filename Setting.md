@@ -18,3 +18,7 @@ TODO: How is this different from the treetop? Do the same people live here? What
 The lowest level of the game. Things here seem larger scale and more imposing.
 
 TODO: What makes this so different from the others? What is the source of the fallen tree? Why is this area rougher than the others, and how? Who lives down here? What problems do they have? What is important to them?
+
+# Towns
+
+# Environments
