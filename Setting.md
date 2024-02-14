@@ -3,16 +3,13 @@ The bulk of the game takes place in a society that lives in large trees. In a la
 
 *note: figure out scale of characters to buildings to trees 
 ## Treetop
-This game takes place in the fantasy city [name]. This treetop society is ancient. It has a capital and satellite cities, which are all located in fairly different spots throughout the tree. This implies that there will be some mixing and gradiation between the three levels. This level is where we find our non-player characters and townspeople. The capital city will probably be in an intricately hollowed out trunk. 
+This game takes place in the fantasy city [name]. This treetop society is ancient. This is where we find our NPCs and shops(?). The government building in the town is made out of an intricately hollowed out trunk. 
     
-The society that exists here celebrates nature above all else. Their religious figures, holidays, and daily activities focus on the maintenance and worship of nature, especially the trees on which they live. However, their connection to the trees has weakened in recent years, literally weakening the life force of the tree. 
+The society that exists here was built upon nature above all else. Their religious figures, holidays, and daily activities focused on the maintenance and worship of nature, especially the trees on which they live. However, their connection to the trees has weakened through the years due to the development of technology, with the society becoming more "self-sufficient" and moving away from worshipping the forest, literally weakening the life force of the trees. 
 
-TODO: Choose a name. what kind of society? Any tensions? Who lives there? What is most important to them? Themes and motifs?
+In between towns, branches, trunks, and bridges make up most of the metroidvania levels 
 
-## Branches
-This is a mid level area, where trunks and branches make up a metroidvania-style map. It is supposed to represent the space between the treetops and the ground. It can have explorable areas which look like: standard forest, bridges, crystalized/petrified wood, dead trees, waterfalls, animal nests, and more. 
-
-TODO: How is this different from the treetop? Do the same people live here? What are some biomes that exist within this larger area? Are there any problems which are unique to this area? 
+TODO: Choose a name. what kind of society? Any tensions? WHat does their technology look like? Who lives there? What is most important to them? Themes and motifs? What are some biomes that exist within this larger area?
 
 ## Ground
 The lowest level of the game. Things here seem larger scale and more imposing.
