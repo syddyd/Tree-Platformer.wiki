@@ -5,7 +5,7 @@ A 2D platformer Metroidvania where the player will journey through an society bu
 
 ## INPROGRESS: Design Pillars 
 - Sense of wonder and exploration
-- Lore-rich world
+- Atmospheric and lore-rich world
 - Satisfying movement 
 - Memorable NPCs
 - Challenging boss fights and interesting enemies 
