@@ -37,3 +37,4 @@ TODO: What makes this so different from the others? What is the source of the fa
 ## Mining City
 
 # Environments
+There should be at least two environments connected to each town, one adjacent to it, and another in between its path and the capital. The one adjacent to it should have to do with the purposes of the town within that world, as only they have easy access to those resources. 
