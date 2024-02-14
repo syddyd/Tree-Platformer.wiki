@@ -12,6 +12,7 @@ A 2D platformer Metroidvania where the player will journey through an society bu
 - Satisfying movement 
 - Challenging boss fights and interesting enemies 
 - Guided non-linearity
+    - Non-linear NPC questlines
 - Utility gated exploration
 
 ##  References IN PROGRESS
