@@ -54,6 +54,7 @@ In the present, there are few spiritual communities in the society. Society must
 ## Sun City
 
 ## Water City
+- Fishing town 
 
 # Biomes
 There should be at least two biomes connected to each town, one adjacent to it, and another in between its path and the capital. The one adjacent to it should have to do with the purposes of the town within that world, as only they have easy access to those resources. That makes a total of at least nine biomes, counting swamp late game area
@@ -63,6 +64,7 @@ There should be at least two biomes connected to each town, one adjacent to it, 
 ## Crystal forest 
 
 ## "Regular" forest 
+- pouring light 
 
 ## Celestial Forest 
 
