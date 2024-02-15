@@ -28,6 +28,8 @@ In the present, there are few spiritual communities in the society. Society must
 - Should the forest be one conscious god, a pantheon of forest spirits, or a non-conscious almost eldritch power
 - Could the fungus be an opposing god?
 
+# Government 
+
 # Technology 
 
 # VERY Rough Map Design
