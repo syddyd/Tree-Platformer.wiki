@@ -17,11 +17,16 @@ The lowest level of the game. Things here seem larger scale and more imposing.
 TODO: What makes this so different from the others? What is the source of the fallen tree? Why is this area rougher than the others, and how? Who lives down here? What problems do they have? What is important to them?
 
 # History
-A old society established on tree tops that are incredibly tall, so much so that you cannot see the bottom, fog covering its base. This society used to be heavily spiritual, deriving their power and abundance from their connection to the trees they live on. But with time and stability, this society slowly abandoned their spiritual practices in order to focus on more “tangible” ways to expand → their own technology 
-In the present, there are few spiritual communities in the society.
+
+A old society established on tree tops that are incredibly tall, so much so that you cannot see the bottom, fog covering its base. This society used to be heavily spiritual, deriving their power and abundance from their connection to the trees they live on. But with time and stability, this society slowly abandoned their spiritual practices in order to focus on more “tangible” ways to expand → their own technology. With a lack of attention and care for the trees, they become vulnerable to disease. This disease is corrupting the forest, making forest creatures aggressive, and the forest has become dangerous and unpredictable. 
+
+In the present, there are few spiritual communities in the society. Society must reconnect with the forest to heal it and themselves. 
 
 
 # Religion
+- the worship is a two way street that provides power to both the society and the forest
+- Should the forest be one conscious god, a pantheon of forest spirits, or a non-conscious almost eldritch power
+- Could the fungus be an opposing god?
 
 # Technology 
 
