@@ -4,26 +4,34 @@ This is a metroidvania style game with utility gated exploration and guided non 
 ## TODO: Make a list of base abilities and info the player has
 ## TODO: make a list of permanent upgrades with description
 
-# Base Movement and Abilities 
-_How are we doing healing?_
+# Combat System
+## Base Combat
+_How are we doing healing?_ 
 
-# Movement Abilities
-## Magic vine
+## Magic Vine Upgrade 
+- Locked until player acquires Magic vine upgrade. They can launch the vine into the enemy to pull themselves towards the enemy. The vine itself deals damage and the pull attack does higher damage (crit hit?) (lock in system for the vine?)
+- Maybe functions as bash from Ori and the blind forest 
+
+# Movement System
+## Base Movement
+
+## Upgrades
+### Magic vine
 - This vine works like a grappling hook, first being cast and attached to a point, then quickly pulling the player towards that point
 Power and abilities are directly connected to the payers connection to the environment
 - Vine swinging as a workaround, grappling hook as a permanent solution
 
-## Wall jump/slide 
+### Wall jump/slide 
 Slide down walls, and bounce off of them. Can work with single or double walls 
 
-## Branch break
+### Branch break
 break platform to move down and unlock paths 
 
-## Dash
+### Dash
 - Quickly move forward by x tiles
 - Can be upgraded to a dash with invincibility frames like the upgraded Cuphead dash
 
-# Combat Abilities 
+# Combat System
 ## Magic Vine Upgrade 
 - Locked until player acquires Magic vine upgrade. They can launch the vine into the enemy to pull themselves towards the enemy. The vine itself deals damage and the pull attack does higher damage (crit hit?) (lock in system for the vine?)
 - Maybe functions as bash from Ori and the blind forest 
@@ -38,13 +46,12 @@ Elden ring quest formula where characters share their story and mention somethin
 - It can update depending on x amount of times you've interacted with the subject
 - It can also note quest hints for the player 
 
+# Environment Mechanics 
 
 
 Upgrades:
-Dash (which can be upgraded to a dash with invincibility frames like the upgraded cuphead dash)
-Wall jump/slide (single wall and double wall)
+
 Double jump
-Glide
 Dynamic weather system
 3d lighting effects (look at graveyard keeper)
 Combat:
