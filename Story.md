@@ -2,9 +2,9 @@
 - The game begins in the farming district, a humble town that is responsible with most of the food harvesting in the trees. They live in small, simple houses and have crops growing atop branches. 
    - How is that food transported to other town → give troops rudimentary wings, like the ones DaVinci drafted (can become late game enemies)
 - In old times, people would ride on the birds to travel long distances, but now they don't know how to tame the birds anymore
-- As the player is from a farming district, there could be NPC interactions where they mention how the harvest hasn't been very plentiful this year --> the tree is producing less food as it is weakened, but the player doesn't known that yet 
+- As the player is from a farming district, there could be NPC interactions where they mention how the harvest hasn't been very plentiful this year → the tree is producing less food as it is weakened, but the player doesn't known that yet 
    - What are you harvesting? Come up with interesting plants perhaps. How would one farm on top of trees?
-- They used to be a very spiritual people, and worship nature, which gave it literal power to continue to give resources for the society to thrive --> this spiritual magic is tanglible in this world and is the source of abilities the player acquires throughout the game
+- They used to be a very spiritual people, and worship nature, which gave it literal power to continue to give resources for the society to thrive → this spiritual magic is tanglible in this world and is the source of abilities the player acquires throughout the game
 - As the society grew in size, they took resources for granted, and began developing their own ways to “tame nature” and their own rudimentary technology
 - As a society, they stopped worshipping nature, letting it exist passively
 - Without worship, nature grows weaker, and becomes vulnerable to disease
@@ -24,11 +24,8 @@
 - Your mobility abilities are unlocked through the tree magic
 - When you find one of the few spiritual leaders, he will tell you that in the old times everyone had the abilities you will unlock → give them fun names 
   - He will also say that he managed to learn a bit but was maybe discouraged by the government maybe? 
-At some point, you will fall off and discover what's at the bottom
-As the player is from a farming district, there could be npc interactions where they mention how the harvest hasn't been very plentiful this yearImplicit things in the narrative: 
-Nature is what allows their society to exist, without nature their society would collapse (literally)
-Bosses that are corrupted forest spirits/beasts
-Forest could catch on fire eventually → magical fire
-Gov leader can fully be in denial, saying that they dont neet to worry about the trees, and that they've progressed past them → maybe he can go mad and throw you off the tree (maybe it could be the first version of a boss fight kinda like godrick in elden ring)
-Spirits can give upgrades (?)
-You can establish that towns are safe locations you can talk to npcs and rest, and then break that pattern by having one town turn on you (boss fight)
+- At some point, you will fall off and discover what's at the bottom → a fungal swamp that is rotting and corrupting the forest
+- Bosses are corrupted forest spirits/beasts
+- Forest could catch on fire eventually → magical fire → maybe as the story goes on the forest can become more perilous and have events like that 
+- Gov leader can fully be in denial, saying that they don't need to worry about the trees, and that they've progressed past them → maybe he can go mad be the one to throw you off the tree (maybe it could be the first version of a boss fight kinda like Godrick in elden ring)
+- We can establish that towns are safe locations you can talk to NPCs and rest, and then break that pattern by having one town turn on you (boss fight)
