@@ -17,7 +17,7 @@ This is a metroidvania style game with utility gated exploration and guided non 
 ### Light Attack
 - Quick attack that deals average amount of damage
 
-###Heavy attack
+### Heavy attack
 - Slower attack that can deal heavy damage
 - Hold key to change to deal more damage
 
