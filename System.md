@@ -29,6 +29,8 @@ This is a metroidvania style game with utility gated exploration and guided non 
 # Movement System
 ## Base Movement
 - No stamina bar for traversal could be an upgrade, but could depend on how that affects movement mechanic smoothness, as I don't want that compromised
+- You can slow down if you fall from too high (or take fall damage) but you can parry/roll to avoid stagger/damage
+- Movement should feel rhythmic, you time things right you can move faster and more effectively
 
 ## Upgrades
 ### Magic vine
@@ -64,17 +66,11 @@ Power and abilities are directly connected to the payers connection to the envir
 ## Dynamic weather system
 ## 3d lighting effects 
 - Look at Graveyard keeper
+## Choices Matter
+- Multiple endings --> once you destroy the disease you can -->try to destroy the trees as they are punishing you and unlock secret tree boss that leads to world destruction
+-  You can choose the trees and fight against the government to rebuild society
+## Save System
+- Player could save by finding a spiritual resting place, where they would maybe find a special plant that heals their ills
 
-Upgrades:
+# Economy
 
-No stamina bar for traversal could be an upgrade, but could depend on how that affects movement mechanic smoothness, as I don't want that compromised
-You can slow down if you fall from too high (or take fall damage) but you can parry/roll to avoid stagger/damage
-Movement should feel rhythmic, you time things right you can move faster and more effectively
-Map edges:
-Cliffside
-Thorns
-Poisonous plants
-Multiple endings --> once you destroy the disease you can -->try to destroy the trees as they are punishing you and unlock secret tree boss that leads to world destruction
---> you can choose the trees and fight against the government to rebuild society
-Explore world economy
-Player could save by finding a spiritual resting place, where they would maybe find a special plant that heals their ills
