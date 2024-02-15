@@ -7,6 +7,12 @@ This game takes place in the fantasy city [name]. This treetop society is ancien
     
 The society that exists here was built upon nature above all else. Their religious figures, holidays, and daily activities focused on the maintenance and worship of nature, especially the trees on which they live. However, their connection to the trees has weakened through the years due to the development of technology, with the society becoming more "self-sufficient" and moving away from worshipping the forest, literally weakening the life force of the trees. 
 
+Map edges:
+- Cliff-side
+- Thorns
+- Poisonous plants
+
+
 In between towns, branches, trunks, and bridges make up most of the metroidvania levels 
 
 TODO: Choose a name. what kind of society? Any tensions? WHat does their technology look like? Who lives there? What is most important to them? Themes and motifs? What are some biomes that exist within this larger area?
