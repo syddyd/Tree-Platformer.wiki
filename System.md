@@ -8,7 +8,8 @@ This is a metroidvania style game with utility gated exploration and guided non 
 ## Base Combat
 _How are we doing healing?_ 
 
-## Magic Vine Upgrade 
+## Upgrades
+### Magic Vine Upgrade 
 - Locked until player acquires Magic vine upgrade. They can launch the vine into the enemy to pull themselves towards the enemy. The vine itself deals damage and the pull attack does higher damage (crit hit?) (lock in system for the vine?)
 - Maybe functions as bash from Ori and the blind forest 
 
@@ -31,17 +32,12 @@ break platform to move down and unlock paths
 - Quickly move forward by x tiles
 - Can be upgraded to a dash with invincibility frames like the upgraded Cuphead dash
 
-# Combat System
-## Magic Vine Upgrade 
-- Locked until player acquires Magic vine upgrade. They can launch the vine into the enemy to pull themselves towards the enemy. The vine itself deals damage and the pull attack does higher damage (crit hit?) (lock in system for the vine?)
-- Maybe functions as bash from Ori and the blind forest 
-
 # Quest System 
 Elden ring quest formula where characters share their story and mention something vague you should investigate. To remedy lost-ness, have journal mechanic make note of that next to the notes about that NPC, so it's not directly a quest but something the player might have interest over
 
-# NPC Dialogue
+# NPC Dialogue System
 
-# Journal
+# Journal System
 - Journal works to note key information about the NPCs, enemies, and environments you encounter
 - It can update depending on x amount of times you've interacted with the subject
 - It can also note quest hints for the player 
