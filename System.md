@@ -6,7 +6,20 @@ This is a metroidvania style game with utility gated exploration and guided non 
 
 # Combat System
 ## Base Combat
-_How are we doing healing?_ 
+- _How are we doing healing?_ 
+- Maybe a stamina bar for combat? 
+  - (Narratively, that could indicate that the forest gives you power to not need stamina while traversing, but the same isn't offered for combat as the forest doesn't work to harm)
+
+### Parry
+- Time enemy attacks to block them
+- Parry boss 3x = stagger 
+
+### Light Attack
+- Quick attack that deals average amount of damage
+
+###Heavy attack
+- Slower attack that can deal heavy damage
+- Hold key to change to deal more damage
 
 ## Upgrades
 ### Magic Vine Upgrade 
@@ -15,6 +28,7 @@ _How are we doing healing?_
 
 # Movement System
 ## Base Movement
+- No stamina bar for traversal could be an upgrade, but could depend on how that affects movement mechanic smoothness, as I don't want that compromised
 
 ## Upgrades
 ### Magic vine
@@ -22,18 +36,22 @@ _How are we doing healing?_
 Power and abilities are directly connected to the payers connection to the environment
 - Vine swinging as a workaround, grappling hook as a permanent solution
 
+###Double jump
+- Press jump button a second time to jump mid-air
+
 ### Wall jump/slide 
-Slide down walls, and bounce off of them. Can work with single or double walls 
+- Slide down walls, and bounce off of them. Can work with single or double walls 
 
 ### Branch break
-break platform to move down and unlock paths 
+- Break platform to move down and unlock paths 
 
 ### Dash
 - Quickly move forward by x tiles
 - Can be upgraded to a dash with invincibility frames like the upgraded Cuphead dash
 
 # Quest System 
-Elden ring quest formula where characters share their story and mention something vague you should investigate. To remedy lost-ness, have journal mechanic make note of that next to the notes about that NPC, so it's not directly a quest but something the player might have interest over
+- Elden ring quest formula where characters share their story and mention something vague you should investigate.
+- Journal mechanic makes note of quest hint next to the notes about that NPC, so it's not directly a quest but something the player might have interest over
 
 # NPC Dialogue System
 
@@ -43,21 +61,12 @@ Elden ring quest formula where characters share their story and mention somethin
 - It can also note quest hints for the player 
 
 # Environment Mechanics 
-
+## Dynamic weather system
+## 3d lighting effects 
+- Look at Graveyard keeper
 
 Upgrades:
 
-Double jump
-Dynamic weather system
-3d lighting effects (look at graveyard keeper)
-Combat:
-Parrying
-Dash
-Grappling hook
-Attack
-Heavy attack
-Special
-Maybe a stamina bar for combat? (Narratively, that could indicate that the forest gives you power to not need stamina while traversing, but the same isn't offered for combat as the forest doesn't work to harm)
 No stamina bar for traversal could be an upgrade, but could depend on how that affects movement mechanic smoothness, as I don't want that compromised
 You can slow down if you fall from too high (or take fall damage) but you can parry/roll to avoid stagger/damage
 Movement should feel rhythmic, you time things right you can move faster and more effectively
