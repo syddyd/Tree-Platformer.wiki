@@ -16,6 +16,10 @@ The lowest level of the game. Things here seem larger scale and more imposing.
 
 TODO: What makes this so different from the others? What is the source of the fallen tree? Why is this area rougher than the others, and how? Who lives down here? What problems do they have? What is important to them?
 
+# Religion
+
+# Technology 
+
 # VERY Rough Map Design
 
 ![Rough-metroidvania-map](https://github.com/syddyd/Tree-Platformer/assets/159822361/55dba2e4-225c-471a-b642-5351f146a236)
