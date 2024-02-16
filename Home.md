@@ -31,6 +31,7 @@ A 2D platformer Metroidvania where the player will journey through an society bu
 - https://fantasyanime.com/valhalla/castlevaniasotn/castlevsotn_maps.htm → Castlevania shadow of night map
 - https://scripterswar.com/hollowknight/map → Hallownest map with item locations 
 - https://www.deviantart.com/magicofgames/art/The-ultimate-Axiom-Verge-Map-818391214 → labelled Axiom Verge map (more sprawled out, good for our concept) 
+- https://www.youtube.com/watch?v=PUhl3zG1GrY&list=PLfDXfqIZvEq7qGTnvu3vVI8UMqtIIuBbP&index=6 → timestamp 6:15 - 13:00 has a good explanation on good and bad guided non-linearity with examples
 ### Bosses
 - Cuphead
 - Blasphemous 
