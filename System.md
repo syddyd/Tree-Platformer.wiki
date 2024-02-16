@@ -3,6 +3,7 @@ This is a metroidvania style game with utility gated exploration and guided non 
 
 # Combat System
 ## Base Combat
+- _What happens when we die is an important question to ask as they player will be reviving thought the game --> is the forest saving your essence? How do we deal with that _
 - _How are we doing healing?_ 
 - Maybe a stamina bar for combat? 
   - (Narratively, that could indicate that the forest gives you power to not need stamina while traversing, but the same isn't offered for combat as the forest doesn't work to harm)
@@ -64,7 +65,7 @@ Power and abilities are directly connected to the payers connection to the envir
 ## 3d lighting effects 
 - Look at Graveyard keeper
 ## Choices Matter
-- Multiple endings --> once you destroy the disease you can -->try to destroy the trees as they are punishing you and unlock secret tree boss that leads to world destruction
+- Multiple endings --> once you destroy the disease you can --> try to destroy the trees as they are punishing you and unlock secret tree boss that leads to world destruction
 -  You can choose the trees and fight against the government to rebuild society
 ## Save System
 - Player could save by finding a spiritual resting place, where they would maybe find a special plant that heals their ills
