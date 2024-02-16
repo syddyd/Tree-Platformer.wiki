@@ -78,7 +78,9 @@ There should be at least two biomes connected to each town, one adjacent to it, 
 
 ## Dark Forest 
 
-## Snowy Forest
+## Destroyed forest
+- The biome that the tree fell from that's connected to the farmer town
+- Can only be accessed later in the game 
 
 ## Bug forest 
 
