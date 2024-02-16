@@ -1,9 +1,6 @@
 # System Overview
 This is a metroidvania style game with utility gated exploration and guided non linear progression. This means that the player will have several permanent upgrades available to them throughout the game that allow them to interact with the map in different ways and progress. Power and abilities are directly connected to the payers connection to the environment. We should give the player temporary work arounds for some areas, and then give them the permanent upgrade. 
 
-## TODO: Make a list of base abilities and info the player has
-## TODO: make a list of permanent upgrades with description
-
 # Combat System
 ## Base Combat
 - _How are we doing healing?_ 
