@@ -74,3 +74,6 @@ Power and abilities are directly connected to the payers connection to the envir
 
 # Economy
 
+# Environment 
+- Parallax scrolling
+
