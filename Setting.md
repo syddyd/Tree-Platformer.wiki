@@ -31,12 +31,14 @@ In the present, there are few spiritual communities in the society. Society must
 
 # Religion
 - the worship is a two way street that provides power to both the society and the forest
-- Should the forest be one conscious god, a pantheon of forest spirits, or a non-conscious almost eldritch power
-- Could the fungus be an opposing god?
+- Pantheon of forest spirits whose existence is all connected to the forest 
+- Develop Spirits 
 
 # Government 
+- _How did the government come into power? What does it do_
 
 # Technology 
+- What is social development? Does development matter if we are putting others in jeopardy (exploitation). Can you have progress and balance at once or must you give up one?
 
 # VERY Rough Map Design
 
