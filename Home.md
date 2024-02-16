@@ -26,7 +26,7 @@ A 2D platformer Metroidvania where the player will journey through an society bu
 ## Design
 ### Maps
 - https://www.hallownest.net/  → detailed map of Hallownest (interactive)
-- https://www.snesmaps.com/maps/SuperMetroid/SuperMetroidMapSelect.html → Super Metroid map
+- https://metroid.retropixel.net/games/metroid3/metroid3_map.gif → Super Metroid map labeled
 - https://imgur.com/gallery/TAezZ → Environmental Station Alpha Map
 - https://fantasyanime.com/valhalla/castlevaniasotn/castlevsotn_maps.htm → Castlevania shadow of night map
 - https://scripterswar.com/hollowknight/map → Hallownest map with item locations 
