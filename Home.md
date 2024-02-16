@@ -38,6 +38,9 @@ A 2D platformer Metroidvania where the player will journey through an society bu
 ### Levels 
 - Inside water section (very tense)
 
+### Lighting 
+- https://steamcommunity.com/games/599140/announcements/detail/1699439264779784595?l=dutch - 
+
 
 ## Artstyle
 ### Ponyo
