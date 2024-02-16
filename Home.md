@@ -22,16 +22,41 @@ A 2D platformer Metroidvania where the player will journey through an society bu
 - Any money spent on the project must be put on a spreadsheet
 
 # References
+
+## Design
+### Maps
+- https://www.hallownest.net/  → detailed map of Hallownest (interactive)
+- https://www.snesmaps.com/maps/SuperMetroid/SuperMetroidMapSelect.html → Super Metroid map
+- https://imgur.com/gallery/TAezZ → Environmental Station Alpha Map
+- https://fantasyanime.com/valhalla/castlevaniasotn/castlevsotn_maps.htm → Castlevania shadow of night map
+- https://scripterswar.com/hollowknight/map → Hallownest map with item locations 
+### Bosses
+- Cuphead
+- Blasphemous 
+### Levels 
+- Inside water section (very tense)
+
+
+## Artstyle
+### Ponyo
+### Arrietty
 ### Hollow Knight 
-Combat, movement,art pipeline, and ability upgrades
-### Blasphemous 
-Combat and boss fights
+- Sprite Sheets
+- Environment layering
 ### Cuphead
-Boss fights and designs 
+- Enemy concepts 
+
+## Mechanics 
+### Hollow Knight 
+- Ability Upgrades
+### Blasphemous 
+- Combat mechanics 
 ### Spiritfarer 
 NPC interactions and population in towns 
 ### Dead Cells
 Movement system
 ### Inside
 Water level (very tense)
+
+
 
