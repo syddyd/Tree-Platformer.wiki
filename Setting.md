@@ -44,8 +44,8 @@ In the present, there are few spiritual communities in the society. Society must
 - What is social development? Does development matter if we are putting others in jeopardy (exploitation). Can you have progress and balance at once or must you give up one?
 
 # VERY Rough Map Design
+![map v2](https://github.com/syddyd/Tree-Platformer/assets/159822361/fbcadc27-b6d6-40a0-9e64-6f0912f26ba7)
 
-![Rough-metroidvania-map](https://github.com/syddyd/Tree-Platformer/assets/159822361/55dba2e4-225c-471a-b642-5351f146a236)
 
 
 # Towns
