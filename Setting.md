@@ -43,7 +43,7 @@ In the present, there are few spiritual communities in the society. Society must
 # Technology 
 - What is social development? Does development matter if we are putting others in jeopardy (exploitation). Can you have progress and balance at once or must you give up one?
 
-# VERY Rough Map Design
+# VERY Rough Map Design V2
 ![map v2](https://github.com/syddyd/Tree-Platformer/assets/159822361/fbcadc27-b6d6-40a0-9e64-6f0912f26ba7)
 
 
