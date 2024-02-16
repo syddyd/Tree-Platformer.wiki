@@ -15,12 +15,15 @@ Map edges:
 
 In between towns, branches, trunks, and bridges make up most of the metroidvania levels 
 
-TODO: Choose a name. what kind of society? Any tensions? WHat does their technology look like? Who lives there? What is most important to them? Themes and motifs? What are some biomes that exist within this larger area?
+TODO: Choose a name. what kind of society? Any tensions? What does their technology look like? Who lives there? What is most important to them? Themes and motifs? What are some biomes that exist within this larger area?
 
 ## Ground
 The lowest level of the game. Things here seem larger scale and more imposing.
 
 TODO: What makes this so different from the others? What is the source of the fallen tree? Why is this area rougher than the others, and how? Who lives down here? What problems do they have? What is important to them?
+
+# People
+- Elves essentially, humanoids with pointy ears but at no point in the story we should refer to them as elves and actually give them a name (nation people name) 
 
 # History
 
