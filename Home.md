@@ -30,7 +30,7 @@ A 2D platformer Metroidvania where the player will journey through an society bu
 - https://imgur.com/gallery/TAezZ → Environmental Station Alpha Map
 - https://fantasyanime.com/valhalla/castlevaniasotn/castlevsotn_maps.htm → Castlevania shadow of night map
 - https://scripterswar.com/hollowknight/map → Hallownest map with item locations 
-- https://www.deviantart.com/magicofgames/art/The-ultimate-Axiom-Verge-Map-818391214 → labelled Axiom Verge map (more sprealed out, good for our concept) 
+- https://www.deviantart.com/magicofgames/art/The-ultimate-Axiom-Verge-Map-818391214 → labelled Axiom Verge map (more sprawled out, good for our concept) 
 ### Bosses
 - Cuphead
 - Blasphemous 
