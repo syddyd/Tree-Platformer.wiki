@@ -13,7 +13,7 @@ Map edges:
 - Poisonous plants
 
 
-In between towns, branches, trunks, and bridges make up most of the metroidvania levels 
+In between towns, branches, trunks, and bridges make up most of the metroidvania levels. There are three  
 
 TODO: Choose a name. what kind of society? Any tensions? What does their technology look like? Who lives there? What is most important to them? Themes and motifs? What are some biomes that exist within this larger area?
 
