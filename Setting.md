@@ -20,20 +20,25 @@ In between towns, branches, trunks, and bridges make up most of the metroidvania
 TODO: Choose a name. what kind of society? Any tensions? What does their technology look like? Who lives there? What is most important to them? Themes and motifs? What are some biomes that exist within this larger area?
 
 ## Ground
-The lowest level of the game. Things here seem larger scale and more imposing.
+The lowest level of the game. Things here seem larger scale and more imposing. Swamp fungal area infected by the disease. Here are remains of a fallen kingdom already brought down by the fungus. Here are mushroom people who have gone mad from the infection. The area is much darker than other areas of the game, covered in fog and roots. 
 
-TODO: What makes this so different from the others? What is the source of the fallen tree? Why is this area rougher than the others, and how? Who lives down here? What problems do they have? What is important to them?
+At the end of the area, player will fight the personification of the disease.
 
 # People
 - Elves essentially, humanoids with pointy ears but at no point in the story we should refer to them as elves and actually give them a name (nation people name) 
+- Everyone is tan because of the sun of the trees
 
 #Culture
 
 # History
 
-A old society established on tree tops that are incredibly tall, so much so that you cannot see the bottom, fog covering its base. This society used to be heavily spiritual, deriving their power and abundance from their connection to the trees they live on. But with time and stability, this society slowly abandoned their spiritual practices in order to focus on more “tangible” ways to expand → their own technology. With a lack of attention and care for the trees, they become vulnerable to disease. This disease is corrupting the forest, making forest creatures aggressive, and the forest has become dangerous and unpredictable. 
+This society began as small communities who worshipped forest spirits, each community worshipping one of the fours forests spirits - the one that provided the region with its specific form of abundance. The forest rewarded their care with resource abundance, along with magic that let them easily traverse the forest. The ideals surrounding the care of the forest extended to care for their community. As the communities grew larger, the began to connect and exchange resources.
 
-In the present, there are few spiritual communities in the society. Society must reconnect with the forest to heal it and themselves. 
+Some time into the connection of the communities, a guild began to develop technology which they said "would let them tame the forest". To them, being reliant on the magic of the forest was limiting the potential of their society, and they wanted to progresses past it. The technology started catching on, and to meet the demand, they needed to organize the communities to provide resources to build thir gadgets. So then, the Guild assigned each community the role of providing resources, or protecting their operation. This way, they effectively became the de-facto government of the society. 
+
+In the present day (when game takes place), the culture of spiritually has become lost to time, being remembered by only the elders and spare shamans in the community. Instead, it has been replaced by technology reminiscent of Da Vincis sketches, and the existence of the forest on the daily lives of the citizens has become almost insignificant (even though they live atop trees). The government is fully established, making one of the towns a "military" station, and fully exploiting the villages most bountiful in resources for their benefit and to keep pushing their tech. Most recently, a new government building was made by carving out the guts of the biggest city in the capital and placing it within it. 
+
+As of recent, the forest that used to be peaceful has become increasingly dangerous and unpredictable, leading to people not travelling in between districts as much as they used to - even with the tech offered by the guild
 
 
 # Religion
