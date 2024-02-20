@@ -6,6 +6,8 @@ The bulk of the game takes place in a society that lives in large trees. In a la
 This game takes place in the fantasy city [name]. This treetop society is ancient. This is where we find our NPCs and shops(?). The government building in the town is made out of an intricately hollowed out trunk. 
     
 The society that exists here was built upon nature above all else. Their religious figures, holidays, and daily activities focused on the maintenance and worship of nature, especially the trees on which they live. However, their connection to the trees has weakened through the years due to the development of technology, with the society becoming more "self-sufficient" and moving away from worshipping the forest, literally weakening the life force of the trees. 
+![b66c761b24cbbf427377cecc152298b8](https://github.com/syddyd/Tree-Platformer/assets/159822361/eb9b41be-9186-453b-ae76-34765405a411)
+
 
 Map edges:
 - Cliff-side
@@ -25,6 +27,8 @@ TODO: What makes this so different from the others? What is the source of the fa
 # People
 - Elves essentially, humanoids with pointy ears but at no point in the story we should refer to them as elves and actually give them a name (nation people name) 
 
+#Culture
+
 # History
 
 A old society established on tree tops that are incredibly tall, so much so that you cannot see the bottom, fog covering its base. This society used to be heavily spiritual, deriving their power and abundance from their connection to the trees they live on. But with time and stability, this society slowly abandoned their spiritual practices in order to focus on more “tangible” ways to expand → their own technology. With a lack of attention and care for the trees, they become vulnerable to disease. This disease is corrupting the forest, making forest creatures aggressive, and the forest has become dangerous and unpredictable. 
@@ -36,6 +40,10 @@ In the present, there are few spiritual communities in the society. Society must
 - the worship is a two way street that provides power to both the society and the forest
 - Pantheon of forest spirits whose existence is all connected to the forest 
 - Develop Spirits 
+## Pantheon
+
+## Mythology
+
 
 # Government 
 - _How did the government come into power? What does it do_
