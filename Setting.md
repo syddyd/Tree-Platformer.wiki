@@ -6,6 +6,7 @@ The bulk of the game takes place in a society that lives in large trees. In a la
 This game takes place in the fantasy city [name]. This treetop society is ancient. This is where we find our NPCs and shops(?). The government building in the town is made out of an intricately hollowed out trunk. 
     
 The society that exists here was built upon nature above all else. Their religious figures, holidays, and daily activities focused on the maintenance and worship of nature, especially the trees on which they live. However, their connection to the trees has weakened through the years due to the development of technology, with the society becoming more "self-sufficient" and moving away from worshipping the forest, literally weakening the life force of the trees. 
+
 ![b66c761b24cbbf427377cecc152298b8](https://github.com/syddyd/Tree-Platformer/assets/159822361/eb9b41be-9186-453b-ae76-34765405a411)
 
 
@@ -20,6 +21,7 @@ TODO: Choose a name. what kind of society? Any tensions? Who lives there? What i
 The lowest level of the game. Things here seem larger scale and more imposing. Swamp fungal area infected by the disease. Here are remains of a fallen kingdom already brought down by the fungus. Here are mushroom people who have gone mad from the infection. The area is much darker than other areas of the game, covered in fog and roots. 
 
 At the end of the area, player will fight the personification of the disease.
+
 ![sddefault](https://github.com/syddyd/Tree-Platformer/assets/159822361/8ebb6554-0ae5-4e7f-a0b9-81a064b62f46)
 
 
@@ -38,9 +40,9 @@ Some time into the connection of the communities, a guild began to develop techn
 In the present day (when game takes place), the culture of spiritually has become lost to time, being remembered by only the elders and spare shamans in the community. Instead, it has been replaced by technology reminiscent of Da Vincis sketches, and the existence of the forest on the daily lives of the citizens has become almost insignificant (even though they live atop trees). The government is fully established, making one of the towns a "military" station, and fully exploiting the villages most bountiful in resources for their benefit and to keep pushing their tech. Most recently, a new government building was made by carving out the guts of the biggest city in the capital and placing it within it. 
 
 As of recent, the forest that used to be peaceful has become increasingly dangerous and unpredictable, leading to people not travelling in between districts as much as they used to - even with the tech offered by the guild
-![3706e2d53c597893bd8df680e8b6fdb7](https://github.com/syddyd/Tree-Platformer/assets/159822361/bd392257-8c9f-4f36-a806-26e497e91d7e)
-![da-vinci-wings](https://github.com/syddyd/Tree-Platformer/assets/159822361/ece4fb1e-74f0-49d4-8b1e-b6fcf2d1e2dc)
 
+![da-vinci-wings](https://github.com/syddyd/Tree-Platformer/assets/159822361/ece4fb1e-74f0-49d4-8b1e-b6fcf2d1e2dc)
+![3706e2d53c597893bd8df680e8b6fdb7](https://github.com/syddyd/Tree-Platformer/assets/159822361/bd392257-8c9f-4f36-a806-26e497e91d7e)
 
 # Religion
 - the worship is a two way street that provides power to both the society and the forest
