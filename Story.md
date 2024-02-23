@@ -1,17 +1,20 @@
 # Story
+## Act 1
 - The game begins in the farming district, a humble town that is responsible with most of the food harvesting in the trees. They live in small, simple houses and have crops growing atop branches. 
-   - How is that food transported to other town → give troops rudimentary wings, like the ones DaVinci drafted (can become late game enemies)
-- In old times, people would ride on the birds to travel long distances, but now they don't know how to tame the birds anymore
-- As the player is from a farming district, there could be NPC interactions where they mention how the harvest hasn't been very plentiful this year → the tree is producing less food as it is weakened, but the player doesn't known that yet 
+   - This town used to worship the spirit of harvest, as their area is the most fertile of the areas 
+   - The player can find an abandoned shrine for the spirit 
+   - The food is transported to the capital via troops that come once a week to collect. They have DaVinci style wings that allow them to fly
+   - In old times, people would ride on the birds to travel long distances, but now they don't know how to tame the birds anymore
+- The player wakes up and goes outside for a normal day of farming, and run into your Grampa (?)
+- In the middle of him telling you your duties for the day, you are interrupted by soldiers coming to collect the crops 
+   - Because the tree is weakened, it is no longer providing plentiful crops 
+   - The troops men are rude, and complain about the bad harvest, saying the Guild will not like that, almost implying there might be punishment 
    - What are you harvesting? Come up with interesting plants perhaps. How would one farm on top of trees?
-- They used to be a very spiritual people, and worship nature, which gave it literal power to continue to give resources for the society to thrive → this spiritual magic is tanglible in this world and is the source of abilities the player acquires throughout the game
-- As the society grew in size, they took resources for granted, and began developing their own ways to “tame nature” and their own rudimentary technology
-- As a society, they stopped worshipping nature, letting it exist passively
-- Without worship, nature grows weaker, and becomes vulnerable to disease
-- The magic in the world is a give and take, it's a two-way street 
-- A fungus-like disease is taking place in the roots, rotting the tree, and in turn corrupting the forest and its creatures
-  - Why does this fungus exist? Where did it come from? Is it sentient? Is it a spell done by someone? 
-- Water that was once pure is now fungal and is contaminating the trees, and that makes the first tree in the history of this society fall
+- The troops take what they need and fly away
+- Grandpa trying to shake off concern, turns back to player and says you must go check on the crops. He says to take a farming tool that can work as a weapon to protect yourself, as the animals have become more agressive for some reason
+- Player walks through farming town, interacting with side NPCs on their way to the crops 
+- Have a newspaper man/town crier sharing the news of the new government building that was revealed the passing week
+- There are signs across the town that point the player towards the crops --> no objective icon
 - The catalyst of the story is this first "suddenly" collapsing
 - The theme then becomes how you must tend to something to have it thrive, and the government is evil → heal by taking care of your community
 - Being from this farther village, the player embarks on the quest to navigate the trees to deliver the news of the fallen tree to the capital
