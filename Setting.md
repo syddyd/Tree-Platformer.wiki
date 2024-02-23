@@ -59,9 +59,9 @@ As of recent, the forest that used to be peaceful has become increasingly danger
 # Technology 
 - What is social development? Does development matter if we are putting others in jeopardy (exploitation). Can you have progress and balance at once or must you give up one?
 
-# VERY Rough Map Design V2
-![map v2](https://github.com/syddyd/Tree-Platformer/assets/159822361/fbcadc27-b6d6-40a0-9e64-6f0912f26ba7)
+# VERY Rough Map Design V3
 
+![Map_Rough_Sketch](https://github.com/syddyd/Tree-Platformer/assets/159822361/05bbae07-4a69-4b74-8e2c-7e1f0afdac1c)
 
 
 # Towns
