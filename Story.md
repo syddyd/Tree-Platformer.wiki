@@ -9,13 +9,23 @@
 - In the middle of him telling you your duties for the day, you are interrupted by soldiers coming to collect the crops 
    - Because the tree is weakened, it is no longer providing plentiful crops 
    - The troops men are rude, and complain about the bad harvest, saying the Guild will not like that, almost implying there might be punishment 
-   - What are you harvesting? Come up with interesting plants perhaps. How would one farm on top of trees?
+   - What are you harvesting? Come up with interesting crops perhaps. How would one farm on top of trees?
 - The troops take what they need and fly away
-- Grandpa trying to shake off concern, turns back to player and says you must go check on the crops. He says to take a farming tool that can work as a weapon to protect yourself, as the animals have become more agressive for some reason
+- Grandpa trying to shake off concern, turns back to player and says you must go check on the crops. He says to take a farming tool that can work as a weapon to protect yourself, as the animals have become more aggressive for some reason
 - Player walks through farming town, interacting with side NPCs on their way to the crops 
 - Have a newspaper man/town crier sharing the news of the new government building that was revealed the passing week
 - There are signs across the town that point the player towards the crops --> no objective icon
-- The catalyst of the story is this first "suddenly" collapsing
+- Once the player reaches the crops, they'll see two enemies hovering over it trying to eat it (large beetles)
+- This scene acts as a combat tutorial session
+- Once the player successfully wards off the bugs, there is a sudden strong tremor --> the tree is collapsing
+- The player runs off of the tree in a tense moment of traversing the falling tree
+   - Around player, villagers scream and fall off the tree
+- As the tree comes down, it also takes a part of the village along with it --> maybe even some NPCs they met on the way to the crops
+- Your grandpa approches and asks if you're okay, and the camera pans to the detroyed tree and village
+- He says you must take the responsibility to deliver this news to the capital, as they cant wait until the soldier come again for help, and other need to tend to their families 
+- The usual path to the capital has been blocked by the fallen tree, so player will have to take the long way, stopping by the Water Village
+- And so, the player embarks into their first biome 
+
 - The theme then becomes how you must tend to something to have it thrive, and the government is evil → heal by taking care of your community
 - Being from this farther village, the player embarks on the quest to navigate the trees to deliver the news of the fallen tree to the capital
 - The ultimate catalyst that made the tree fall was the new capital building being carved into a tree/inside a tree 
