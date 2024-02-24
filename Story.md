@@ -53,9 +53,21 @@
 - This Village has waterfalls pouring down the trees, forming lakes. The architecture is much more advanced, and is much bigger than the Farming Town. 
 - They used to worship the spirit of water, which has a lot of connection with knowledge. They worked with nature to understand it better, finding medical properties and how to be more efficient while maintaining balance. They would send their medicine men to other areas to share knowledge and provide care for those in other districts that needed it 
 - In present day, they are an alchemist and fishing, with a focus on exports and using natural properties for profit
-- However, the player can find small communities of those who still practice medicinal work, which is discouraged by the guild 
+- It is likely that some players will just try to immediatly find a way out of town to go straight to the capital
+- To avoid that, add an ability gate --> as gap wall is too high to make it
+  - This will encourage players to look around to find a solution
+- They head to the Alchemy Building to talk to the city leader 
+- She is scared but immediately sends a team to research
+- She also mentions that there used to be a bridge there but it got destroyed by creatures, and the guilt still hasnt sent people to fix it, so they can't help the player with figuring out how to progress 
+- However, the player can find a small community of those who still practice medicinal work, which is discouraged by the guild 
   - Maybe they can act as a "shop" to upgrade healing abilities 
-
+- Player meets an the elder and leader of said community, and he says that maybe you'll be able to climb the wall if you can connect with the forest, and points the player towards the water biome, that is fairly hidden for the player
+  - He gives player a landmark to follow
+  - Why does he think going that way will lead to unlocking the ability? 
+  - What is in this biome  
+    - Wall climb ability 
+- The player then heads to the water biome 
+## Biome 2
 
 - The theme then becomes how you must tend to something to have it thrive, and the government is evil → heal by taking care of your community
   - If so, maybe add that they had to remove people from their houses to make space for the new gov buildings 
