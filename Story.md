@@ -1,30 +1,36 @@
 # Story
-## Act 1
+## Prologue
 - The game begins in the farming district, a humble town that is responsible with most of the food harvesting in the trees. They live in small, simple houses and have crops growing atop branches. 
    - This town used to worship the spirit of harvest, as their area is the most fertile of the areas 
    - The player can find an abandoned shrine for the spirit 
    - The food is transported to the capital via troops that come once a week to collect. They have DaVinci style wings that allow them to fly
    - In old times, people would ride on the birds to travel long distances, but now they don't know how to tame the birds anymore
-- The player wakes up and goes outside for a normal day of farming, and run into your Grampa (?)
+- The player wakes up and goes outside for a normal day of farming, and run into your Grandpa (?)
 - In the middle of him telling you your duties for the day, you are interrupted by soldiers coming to collect the crops 
    - Because the tree is weakened, it is no longer providing plentiful crops 
    - The troops men are rude, and complain about the bad harvest, saying the Guild will not like that, almost implying there might be punishment 
    - What are you harvesting? Come up with interesting crops perhaps. How would one farm on top of trees?
+   - How does the technology impact farming? Are they given tools to make farming easier, or are they left to their own devices?
+   - Maybe you can have an NPC farmer complain about how they wish they would use the tech to make their jobs easier instead of just giving it to the troops 
 - The troops take what they need and fly away
-- Grandpa trying to shake off concern, turns back to player and says you must go check on the crops. He says to take a farming tool that can work as a weapon to protect yourself, as the animals have become more aggressive for some reason
-- Player walks through farming town, interacting with side NPCs on their way to the crops 
+- Grandpa - trying to shake off concern - turns back to player and says you must go check on the crops. He says to take a farming tool that can work as a weapon to protect yourself, as the forest creatures have gotten more aggressive lately
+- Player then walks through farming town, interacting with side NPCs on their way to the crops 
 - Have a newspaper man/town crier sharing the news of the new government building that was revealed the passing week
 - There are signs across the town that point the player towards the crops --> no objective icon
 - Once the player reaches the crops, they'll see two enemies hovering over it trying to eat it (large beetles)
-- This scene acts as a combat tutorial session
+   - This scene acts as a combat tutorial session
 - Once the player successfully wards off the bugs, there is a sudden strong tremor --> the tree is collapsing
 - The player runs off of the tree in a tense moment of traversing the falling tree
    - Around player, villagers scream and fall off the tree
+   - Have one of the NPCs the player interacted with fall off the tree, the player seeing it and not being able to do anything about it (intentional lack of agency to contrast the agency of the player by late game, at this point they are too unskilled to do anything "heroic")
 - As the tree comes down, it also takes a part of the village along with it --> maybe even some NPCs they met on the way to the crops
-- Your grandpa approches and asks if you're okay, and the camera pans to the detroyed tree and village
+- Your grandpa approaches and asks if you're okay, and the camera pans to the destroyed tree and village
+- NPCs are gathered looking at the destruction
 - He says you must take the responsibility to deliver this news to the capital, as they cant wait until the soldier come again for help, and other need to tend to their families 
+- On their way out of town, the player talks to some NPCs that somberly talking about their lost loved ones 
 - The usual path to the capital has been blocked by the fallen tree, so player will have to take the long way, stopping by the Water Village
 - And so, the player embarks into their first biome 
+- ***TITLE CARD***
 
 - The theme then becomes how you must tend to something to have it thrive, and the government is evil → heal by taking care of your community
 - Being from this farther village, the player embarks on the quest to navigate the trees to deliver the news of the fallen tree to the capital
