@@ -24,13 +24,16 @@
    - Around player, villagers scream and fall off the tree
    - Have one of the NPCs the player interacted with fall off the tree, the player seeing it and not being able to do anything about it (intentional lack of agency to contrast the agency of the player by late game, at this point they are too unskilled to do anything "heroic")
 - As the tree comes down, it also takes a part of the village along with it --> maybe even some NPCs they met on the way to the crops
+- ***TITLE CARD***
+
+## Act 1
 - Your grandpa approaches and asks if you're okay, and the camera pans to the destroyed tree and village
 - NPCs are gathered looking at the destruction
 - He says you must take the responsibility to deliver this news to the capital, as they cant wait until the soldier come again for help, and other need to tend to their families 
 - On their way out of town, the player talks to some NPCs that somberly talking about their lost loved ones 
 - The usual path to the capital has been blocked by the fallen tree, so player will have to take the long way, stopping by the Water Village
 - And so, the player embarks into their first biome 
-- ***TITLE CARD***
+
 
 - The theme then becomes how you must tend to something to have it thrive, and the government is evil → heal by taking care of your community
 - Being from this farther village, the player embarks on the quest to navigate the trees to deliver the news of the fallen tree to the capital
