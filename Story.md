@@ -1,5 +1,5 @@
-# Story
-## Prologue
+
+# Prologue
 - The game begins in the farming district, a humble town that is responsible with most of the food harvesting in the trees. They live in small, simple houses and have crops growing atop branches. 
    - This town used to worship the spirit of harvest, as their area is the most fertile of the areas 
    - The player can find an abandoned shrine for the spirit 
@@ -27,19 +27,34 @@
 - As the tree comes down, it also takes a part of the village along with it --> maybe even some NPCs they met on the way to the crops
 - ***TITLE CARD***
 
-## Act 1
+# Act 1
 - Your grandpa approaches and asks if you're okay, and the camera pans to the destroyed tree and village
 - NPCs are gathered looking at the destruction
 - He says you must take the responsibility to deliver this news to the capital, as they cant wait until the soldier come again for help, and other need to tend to their families 
 - On their way out of town, the player talks to some NPCs that somberly talking about their lost loved ones 
 - The usual path to the capital has been blocked by the fallen tree, so player will have to take the long way, stopping by the Water Village before making their way over the the capital
 - And so, the player embarks into their first biome 
+## Biome 1
 - This biome is lush, with sunbeams peeking through the canopy, ferns, vines, moss, and alien flowers growing all around --> some being dangerous 
 - Not too far from town, the player can find an abandoned shrine for the spirit of harvest. Here, you can find a mural that gives some insight into the myths and history of the forest. Player can also save and recover health here 
-- In this biome, the player will be fighting bug enemies (also maybe lizards? figure out other enemy types)
-- It is also here that they will find and fight their first currupted boss that has the forest spirit trapped inside
+   - Every biome had one big shrine with statue or other form of imagery of its respective patron spirit, and a mural depicting a myth attached to the spirit
+   - Along that, there are also small shrines with much smaller depictions of the spirits that act simply as save areas rather than environmental storytelling
+   - The game will also auto-save at town entrances and when player enters town buildings 
+- In this biome, the player will be fighting bug enemies 
+   - also maybe lizards? figure out other enemy types
+- It is also here that they will find and fight their first corrupted boss that has the forest spirit trapped inside
 - After defeating it, the forest spirit is released, the player can see it coming out of the bosses body, the spirit now free and the creature cleansed 
 - Be also see flowers bloom of the ground, where your first forest-given ability is picked up --> dash  
+   - maybe dont give first ability here, have player fight the boss ability-less 
+   - _Actually lets **not** make the first boss a spirit, come back to this later_
+- The player explores the biome further, now bring able to unlock certain areas they couldn't previously 
+- After defeating spirit boss, player is able to make their way to the Water Village 
+## Water Village
+- This Village has waterfalls pouring down the trees, forming lakes. The architecture is much more advanced, and is much bigger than the Farming Town. 
+- They used to worship the spirit of water, which has a lot of connection with knowledge. They worked with nature to understand it better, finding medical properties and how to be more efficient while maintaining balance. They would send their medicine men to other areas to share knowledge and provide care for those in other districts that needed it 
+- In present day, they are an alchemist and fishing, with a focus on exports and using natural properties for profit
+- However, the player can find small communities of those who still practice medicinal work, which is discouraged by the guild 
+  - Maybe they can act as a "shop" to upgrade healing abilities 
 
 
 - The theme then becomes how you must tend to something to have it thrive, and the government is evil → heal by taking care of your community
