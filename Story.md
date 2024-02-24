@@ -16,6 +16,7 @@
 - Grandpa - trying to shake off concern - turns back to player and says you must go check on the crops. He says to take a farming tool that can work as a weapon to protect yourself, as the forest creatures have gotten more aggressive lately
 - Player then walks through farming town, interacting with side NPCs on their way to the crops 
 - Have a newspaper man/town crier sharing the news of the new government building that was revealed the passing week
+- Mentioned in passing via NPC conversation, no one even noticed how not okay it is to carve the trees guts out to place the government in it
 - There are signs across the town that point the player towards the crops --> no objective icon
 - Once the player reaches the crops, they'll see two enemies hovering over it trying to eat it (large beetles)
    - This scene acts as a combat tutorial session
@@ -31,17 +32,19 @@
 - NPCs are gathered looking at the destruction
 - He says you must take the responsibility to deliver this news to the capital, as they cant wait until the soldier come again for help, and other need to tend to their families 
 - On their way out of town, the player talks to some NPCs that somberly talking about their lost loved ones 
-- The usual path to the capital has been blocked by the fallen tree, so player will have to take the long way, stopping by the Water Village
+- The usual path to the capital has been blocked by the fallen tree, so player will have to take the long way, stopping by the Water Village before making their way over the the capital
 - And so, the player embarks into their first biome 
+- This biome is lush, with sunbeams peeking through the canopy, ferns, vines, moss, and alien flowers growing all around --> some being dangerous 
+- Not too far from town, the player can find an abandoned shrine for the spirit of harvest. Here, you can find a mural that gives some insight into the myths and history of the forest. Player can also save and recover health here 
+- In this biome, the player will be fighting bug enemies (also maybe lizards? figure out other enemy types)
+- It is also here that they will find and fight their first currupted boss that has the forest spirit trapped inside
+- After defeating it, the forest spirit is released, the player can see it coming out of the bosses body, the spirit now free and the creature cleansed 
+- Be also see flowers bloom of the ground, where your first forest-given ability is picked up --> dash  
 
 
 - The theme then becomes how you must tend to something to have it thrive, and the government is evil → heal by taking care of your community
-- Being from this farther village, the player embarks on the quest to navigate the trees to deliver the news of the fallen tree to the capital
-- The ultimate catalyst that made the tree fall was the new capital building being carved into a tree/inside a tree 
-  - That is the ultimate disrespect to the forest, taking what has supported them their whole history, gutting it out, and replacing it with a government institution, communicating that the government should be worshipped 
-  - Should we make the capital tree the biggest one?
   - If so, maybe add that they had to remove people from their houses to make space for the new gov buildings 
-- Mentioned in passing via NPC conversation, no one even noticed how not okay it is to carve the trees guts out to place the government in it
+
 - Towns aren't as connected anymore because the superhuman mobility was given by the forest spirits → they are disconnected so now they can't move easily anymore
 - Your mobility abilities are unlocked through the tree magic
 - When you find one of the few spiritual leaders, he will tell you that in the old times everyone had the abilities you will unlock → give them fun names 
