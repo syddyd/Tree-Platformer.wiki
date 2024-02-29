@@ -29,8 +29,6 @@ At the end of the area, player will fight the personification of the disease.
 - Elves essentially, humanoids with pointy ears but at no point in the story we should refer to them as elves and actually give them a name (nation people name) 
 - Everyone is tan because of the sun of the trees
 
-#Culture
-
 # History
 
 This society began as small communities who worshipped forest spirits, each community worshipping one of the fours forests spirits - the one that provided the region with its specific form of abundance. The forest rewarded their care with resource abundance, along with magic that let them easily traverse the forest. The ideals surrounding the care of the forest extended to care for their community. As the communities grew larger, the began to connect and exchange resources.
@@ -45,10 +43,24 @@ As of recent, the forest that used to be peaceful has become increasingly danger
 ![3706e2d53c597893bd8df680e8b6fdb7](https://github.com/syddyd/Tree-Platformer/assets/159822361/bd392257-8c9f-4f36-a806-26e497e91d7e)
 
 # Religion
-- the worship is a two way street that provides power to both the society and the forest
-- Pantheon of forest spirits whose existence is all connected to the forest 
-- Develop Spirits 
-## Pantheon
+- Worship is a two way street that provides power to both the society and the forest
+- Pantheon of Mother Tree and four Forest Spirits
+- Each town held one of the spirits as their patron, localizing the culture and roles
+- The patron spirits are connected to the resources and characteristics most abundant to the region
+- Besides elemental truths, the forest spirits also carry traits that their respective worshippers reflect, such as bravery, intelligence, care, etc.
+## Spirits 
+### Spirit of the Harvest
+- Responsible for all the plant growth in the forest 
+- Patron of the Farming Village 
+- **Represents:**life, growth, abundance, and nurturing
+- **Symbols:**
+- **Colors:**
+- **Patron Animal/Creature:**
+- **Form of Worship:**
+- **Personality traits:**
+### Spirit of Water 
+### Spirit of the Sun
+### Spirit of Decay
 
 ## Mythology
 
