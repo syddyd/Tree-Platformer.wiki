@@ -6,11 +6,11 @@
 - Lots of shops, an industrial sector
 - Pointier designs, more divorced from natural aesthetic
 
-## Farming Village
+# Farming Village
 
-## Mining Town
+# Mining Town
 
-## Sun Town
+# Sun Town
 
-## Water Town
+# Water Town
 - Fishing town 
