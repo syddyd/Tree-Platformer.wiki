@@ -1,7 +1,7 @@
 **Design Doc**
 * [Home](https://github.com/syddyd/Tree-Platformer/wiki)
 * [Setting](https://github.com/syddyd/Tree-Platformer/wiki/Setting)
-* * [History]
+* * [History](https://github.com/syddyd/Tree-Platformer/wiki/History)
 * [Story](https://github.com/syddyd/Tree-Platformer/wiki/Story)
 * [System](https://github.com/syddyd/Tree-Platformer/wiki/System)
 * [Art](https://github.com/syddyd/Tree-Platformer/wiki/Art)
