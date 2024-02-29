@@ -3,6 +3,7 @@
 * [Setting](https://github.com/syddyd/Tree-Platformer/wiki/Setting)
   * [History](https://github.com/syddyd/Tree-Platformer/wiki/History)
   * [Religion](https://github.com/syddyd/Tree-Platformer/wiki/Religion)
+  * [Settlements](https://github.com/syddyd/Tree-Platformer/wiki/Settlements)
 * [Story](https://github.com/syddyd/Tree-Platformer/wiki/Story)
 * [System](https://github.com/syddyd/Tree-Platformer/wiki/System)
 * [Art](https://github.com/syddyd/Tree-Platformer/wiki/Art)
