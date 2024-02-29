@@ -29,53 +29,6 @@ At the end of the area, player will fight the personification of the disease.
 - Elves essentially, humanoids with pointy ears but at no point in the story we should refer to them as elves and actually give them a name (nation people name) 
 - Everyone is tan because of the sun of the trees
 
-# Religion
-- Worship is a two way street that provides power to both the society and the forest
-- Pantheon of Mother Tree and four Forest Spirits
-- Each town held one of the spirits as their patron, localizing the culture and roles
-- The patron spirits are connected to the resources and characteristics most abundant to the region
-- Besides elemental truths, the forest spirits also carry traits that their respective worshippers reflect, such as bravery, intelligence, care, etc.
-## Spirits 
-### Spirit of the Harvest
-- Responsible for all the plant growth in the forest 
-- Patron of the Farming Village 
-- **Represents:** life, growth, abundance, and nurturing
-- **Symbols:**
-- **Colors:**
-- **Patron Animal/Creature:**
-- **Form of Worship:**
-- **Personality traits:**
-### Spirit of Water 
-- Responsible for the flowing waters in the forest 
-- Patron of the Water Town
-- **Represents:** Healing, knowledge, sustenance, and logic 
-- **Symbols:**
-- **Colors:**
-- **Patron Animal/Creature:**
-- **Form of Worship:**
-- **Personality traits:**
-### Spirit of the Sun
-- Responsible for the sun that shines upon the forest 
-- Patron of the Sun Town
-- **Represents:** creation, purity, strength, power 
-- **Symbols:**
-- **Colors:**
-- **Patron Animal/Creature:**
-- **Form of Worship:**
-- **Personality traits:**
-### Spirit of Decay
-- Responsible for the transition between life and death
-- Patron of the Mining town
-- **Represents:** death, celestial, renewal, change, passage, and transformation 
-- **Symbols:**
-- **Colors:**
-- **Patron Animal/Creature:**
-- **Form of Worship:**
-- **Personality traits:**
-
-## Mythology
-
-
 # Government 
 - _How did the government come into power? What does it do_
 
@@ -85,26 +38,6 @@ At the end of the area, player will fight the personification of the disease.
 # VERY Rough Map Design V3
 
 ![Map_Rough_Sketch](https://github.com/syddyd/Tree-Platformer/assets/159822361/05bbae07-4a69-4b74-8e2c-7e1f0afdac1c)
-
-
-# Towns
-
-## Capital
-- No patron, created to connect the four towns and manage tech production
-- Only city in the area, largest populated area
-- Largest tree known located there, government building carved out of it 
-- More intricate architecture, many man-made buildings 
-- Lots of shops, an industrial sector
-- Pointier designs, more divorced from natural aesthetic
-
-## Farming/
-
-## Mining Town
-
-## Sun City
-
-## Water City
-- Fishing town 
 
 # Biomes
 There should be at least two biomes connected to each town, one adjacent to it, and another in between its path and the capital. The one adjacent to it should have to do with the purposes of the town within that world, as only they have easy access to those resources. That makes a total of at least nine biomes, counting swamp late game area
