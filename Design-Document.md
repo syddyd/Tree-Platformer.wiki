@@ -1,5 +1,5 @@
 <details>
-<summary> # About this Section</summary>
+  <summary> # About this Section</summary>
 
 This section encompasses the central content and most crucial part of the entire template. The Game Design Document (GDD) stands as a pivotal document in video game development, offering a comprehensive blueprint that leads the development team in the game creation journey.
 
