@@ -1,7 +1,7 @@
 <details>
-<summary>#About this Section</summary>
-<aside>
-<img src="/icons/info-alternate_gray.svg" alt="/icons/info-alternate_gray.svg" width="40px" /> This section encompasses the central content and most crucial part of the entire template. The Game Design Document (GDD) stands as a pivotal document in video game development, offering a comprehensive blueprint that leads the development team in the game creation journey.
+<summary># About this Section</summary>
+
+This section encompasses the central content and most crucial part of the entire template. The Game Design Document (GDD) stands as a pivotal document in video game development, offering a comprehensive blueprint that leads the development team in the game creation journey.
 
 The primary purposes of the GDD include:
 
@@ -15,7 +15,9 @@ The primary purposes of the GDD include:
 - **Market Analysis and Target Audience**: It includes an analysis of the target audience, market trends, and competitors, aligning the game's design with player expectations and market demands.
 - **Development Timeline and Resource Allocation**: Often, the document includes a production timeline, milestones, and resource management plans to facilitate effective project management and workflow.
 - **Quality Assurance and Testing Plans**: The GDD details plans for quality assurance, bug tracking, and testing throughout the development process.
-</aside>
+
+
+
 # Contents (link to respective pages) 
 ### Narrative 
 ### Game Design
