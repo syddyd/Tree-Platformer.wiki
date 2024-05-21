@@ -1,4 +1,4 @@
-![image](https://github.com/syddyd/Tree-Platformer/assets/159822361/0514f2e1-9612-4bd5-83da-571952b90183)
+![](332598449-0514f2e1-9612-4bd5-83da-571952b90183.png)
 Welcome to the Tree-Metroidvania wiki!
 
 # Game summary 
