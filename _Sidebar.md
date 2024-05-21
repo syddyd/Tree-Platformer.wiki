@@ -1,4 +1,4 @@
-**Design Doc**
+**GDD Contents**
 * [Home](https://github.com/syddyd/Tree-Platformer/wiki)
 * [Setting](https://github.com/syddyd/Tree-Platformer/wiki/Setting)
   * [History](https://github.com/syddyd/Tree-Platformer/wiki/History)
