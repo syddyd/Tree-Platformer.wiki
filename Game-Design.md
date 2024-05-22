@@ -20,7 +20,7 @@ A game designer's role is central to the game development process, requiring bot
 
 ## Contents (link to pages)
 ### [💡](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) [Concept](https://github.com/syddyd/Tree-Platformer/wiki/Concept)
-### [🔗](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) Prototype
+### [🔗](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) [Prototype](https://github.com/syddyd/Tree-Platformer/wiki/Prototype)
 ### [💬](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) UI
 ### [🎮](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) Controls
 ### [🌎](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) World Design
