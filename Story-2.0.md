@@ -44,3 +44,14 @@ Lastly, consider the emotional journey you want players to experience. Design mo
 Writing for games is a dynamic and iterative process that requires a good balance between narrative and gameplay. By focusing on player agency, integrating the story into the game world, and carefully planning the emotional journey, you can create a quest that players will find compelling and rewarding. Remember, the goal is to make the narrative feel like a natural and essential part of the game that enhances the overall experience.
 
 </details>
+
+## Contents
+ 
+### Tagline
+### Springboards
+### Premise
+### Synopsis
+### Setting 
+### Themes
+### Plot Breakdown
+### Backstory
