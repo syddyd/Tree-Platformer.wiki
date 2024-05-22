@@ -19,6 +19,6 @@ The primary purposes of the GDD include:
 
 # Contents (link to respective pages) 
 ### [✏](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) [Narrative](https://github.com/syddyd/Tree-Platformer/wiki/Narrative)
-### [👾](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) Game Design
+### [👾](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) [Game Design](https://github.com/syddyd/Tree-Platformer/wiki/Game-Design)
 ### [💻](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) Technical
 ### [🎨](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) Artwork
