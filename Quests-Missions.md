@@ -31,3 +31,7 @@
 The key to designing intriguing quests is to keep the player engaged through compelling storytelling, meaningful choices, and gameplay that feels rewarding and integral to the world you've created.
 
 </details>
+
+## Contents 
+## [🌐](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) Quest List
+## [📍](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) Mission List
