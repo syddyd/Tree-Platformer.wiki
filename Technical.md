@@ -23,6 +23,6 @@ This section of the GDD is critical for developers, technical leads, and project
 
 </details>
 
-## Contents
+## Contents (link to pages)
 ### [💾](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) Tech Stack
 ### [📦](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) Asset List
