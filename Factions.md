@@ -1,0 +1,1 @@
+Allows for defining factions of any type. Factions come in all sorts and shapes, from small, individual groups, through corporations, up to whole governments. Factions usually have members and leaders, often hierarchies and even ranks among their members.
