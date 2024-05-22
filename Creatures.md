@@ -1,0 +1,1 @@
+A database for defining and fleshing-out creatures and monsters. Unlike characters, creatures are typically mob-like entities, often hostile, that can appear in multiples and can have boss creatures among them which are bigger and stronger. 
