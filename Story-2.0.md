@@ -1,8 +1,7 @@
 <details>
   <summary><b>About this Section</summary>
 
-[ℹ](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) <aside>
-<img src="/icons/info-alternate_gray.svg" alt="/icons/info-alternate_gray.svg" width="40px" /> Writing a dynamic story or quest for a game can be a challenge for writers looking to create an engaging and interactive experience. Here's a short guide to help you navigate the process of crafting compelling game narratives:
+[ℹ](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) Writing a dynamic story or quest for a game can be a challenge for writers looking to create an engaging and interactive experience. Here's a short guide to help you navigate the process of crafting compelling game narratives:
 
 ### 1. Understand Your Game's Core Mechanics
 
