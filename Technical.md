@@ -22,3 +22,7 @@
 This section of the GDD is critical for developers, technical leads, and project managers to understand the technical scope and requirements of the game, aiding in effective planning and resource allocation.
 
 </details>
+
+## Contents
+### [💾](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) Tech Stack
+### [📦](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) Asset List
