@@ -1,0 +1,1 @@
+A database for defining and fleshing-out highly detailed characters of any kind.
