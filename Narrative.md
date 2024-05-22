@@ -1,4 +1,4 @@
 <details>
   <summary><b>About this Section</summary>
-[ℹ](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) This is the writer’s section! It’s all about the story (if any) and characters, factions, and locations of the game. It is divided further into a Story section which provides a setup typical for fiction writing and several databases to define characters, creatures, factions, locations as well as sections to build quests and missions .
+    [ℹ](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal)This is the writer’s section! It’s all about the story (if any) and characters, factions, and locations of the game. It is divided further into a Story section which provides a setup typical for fiction writing and several databases to define characters, creatures, factions, locations as well as sections to build quests and missions .
 </details>
