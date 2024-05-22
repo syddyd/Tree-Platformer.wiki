@@ -6,7 +6,7 @@
 
 ## Contents (to be linked to pages)
 ### [📖](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) [Story](https://github.com/syddyd/Tree-Platformer/wiki/Story-2.0)
-### [👤](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) Characters
+### [👤](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) [Characters](https://github.com/syddyd/Tree-Platformer/wiki/Characters)
 ### [🐉](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) Creatures
 ### [👥](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) Factions
 ### [🌳](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) Locations
