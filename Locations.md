@@ -1,0 +1,1 @@
+A database for defining locations, be it a room in a house, a district in a city, a land region, or a planet, this database offers the required flexibility and detail.
