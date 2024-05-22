@@ -17,7 +17,7 @@ The primary purposes of the GDD include:
 </details>
 
 # Contents (link to respective pages) 
-### Narrative 
+### [✏](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal)Narrative 
 ### Game Design
 ### Technical
 ### Artwork
