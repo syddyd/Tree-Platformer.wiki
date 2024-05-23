@@ -25,3 +25,12 @@ In summary, the Input System is fundamental in creating an immersive and interac
   - It should also be able to set a mouse- and gamepad input for every action.
 
 ## Input Mappings 
+
+| Function | Category | Key (alt) | Mouse | Controller |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | 
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | 
+
+## Keyboard Diagrams
+### Standard 104-key US QWERTY Keyboard
+![image](https://github.com/syddyd/Tree-Platformer/assets/159822361/994f2a95-d4af-4350-a6da-7bfefe3262f3)
