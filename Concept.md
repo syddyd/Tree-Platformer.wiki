@@ -5,6 +5,6 @@
 </details>
 
 ## Contents (link to pages)
-### Brainstorming
+### [Brainstorming](https://github.com/syddyd/Tree-Platformer/wiki/Brainstorming)
 ### Research
 ### Ideas
