@@ -7,6 +7,7 @@
   * [Artwork](https://github.com/syddyd/Tree-Platformer/wiki/Artwork)
 * [Planning](https://github.com/syddyd/Tree-Platformer/wiki/Planning)
 * [Reference](https://github.com/syddyd/Tree-Platformer/wiki/Reference)
+* [Scrap](https://github.com/syddyd/Tree-Platformer/wiki/Scrap)
 * [Setting](https://github.com/syddyd/Tree-Platformer/wiki/Setting)
   * [History](https://github.com/syddyd/Tree-Platformer/wiki/History)
   * [Religion](https://github.com/syddyd/Tree-Platformer/wiki/Religion)
