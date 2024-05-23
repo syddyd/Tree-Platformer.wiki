@@ -65,5 +65,17 @@ Overall, world design in game development is about creating a cohesive, visually
 
 </details>
 
-## Contents (link to pages)
-### Prototype Scene
+This is a metroidvania style game with utility gated exploration and guided non linear progression. This means that the player will have several permanent upgrades available to them throughout the game that allow them to interact with the map in different ways and progress. Power and abilities are directly connected to the payers connection to the environment. We should give the player temporary work arounds for some areas, and then give them the permanent upgrade.
+
+# Contents (link to pages)
+## Prototype Scene
+## Dynamic weather system
+## 3d lighting effects 
+- Look at Graveyard keeper
+## Choices Matter
+- Multiple endings --> once you destroy the disease you can --> try to destroy the trees as they are punishing you and unlock secret tree boss that leads to world destruction
+-  You can choose the trees and fight against the government to rebuild society
+## Save System
+- Player could save by finding a spiritual resting place, where they would maybe find a special plant that heals their ills
+## Environment 
+- Parallax scrolling
