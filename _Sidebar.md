@@ -2,6 +2,9 @@
 * [Home](https://github.com/syddyd/Tree-Platformer/wiki)
 * [Design Document](https://github.com/syddyd/Tree-Platformer/wiki/Design-Document)
 * [Planning](https://github.com/syddyd/Tree-Platformer/wiki/Planning)
+  * Narrative 
+  * Game Design
+  * Technical
 * [Setting](https://github.com/syddyd/Tree-Platformer/wiki/Setting)
   * [History](https://github.com/syddyd/Tree-Platformer/wiki/History)
   * [Religion](https://github.com/syddyd/Tree-Platformer/wiki/Religion)
