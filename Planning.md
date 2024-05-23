@@ -16,3 +16,7 @@ In addition, this section provides an Expenses table which can be used to track 
 ## [Epics](https://app.asana.com/0/1207388008228239/1207388021667260)
 ## [Tasks](https://app.asana.com/0/1207388007847625/1207387971356479)
 ## Expanses
+| Expense | Cost | Type | Purpose | Link |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | 
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | 
