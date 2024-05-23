@@ -10,9 +10,3 @@
 * [Reference](https://github.com/syddyd/Tree-Platformer/wiki/Reference)
 * [Scrap](https://github.com/syddyd/Tree-Platformer/wiki/Scrap)
 * [Press Kit](https://github.com/syddyd/Tree-Platformer/wiki/Press-Kit)
-* [Art](https://github.com/syddyd/Tree-Platformer/wiki/Art)
-* [Enemies](https://github.com/syddyd/Tree-Platformer/wiki/Enemies)
-
-**Index**
-
-**Archive**
