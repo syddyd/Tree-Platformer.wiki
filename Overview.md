@@ -62,3 +62,14 @@
 | Estimated Price | Content Cell |
 | Estimated Delivery Date | Content Cell |
 
+<details>
+  <summary><b>Team</summary>
+
+[ℹ](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal)Used for keeping track of team members and their roles in the project.
+
+</details>
+
+| Name  | Role | Email |
+| ------------- | ------------- | ------------- |
+| Atlas  | Game Artist | Content Cell |
+| Syd  | Game Programmer | Content Cell |
