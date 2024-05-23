@@ -1,0 +1,1 @@
+[ℹ](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal)
