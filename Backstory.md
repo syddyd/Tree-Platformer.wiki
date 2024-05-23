@@ -36,6 +36,14 @@ As of recent, the forest that used to be peaceful has become increasingly danger
 
 ![da-vinci-wings](https://github.com/syddyd/Tree-Platformer/assets/159822361/ece4fb1e-74f0-49d4-8b1e-b6fcf2d1e2dc)
 ![3706e2d53c597893bd8df680e8b6fdb7](https://github.com/syddyd/Tree-Platformer/assets/159822361/bd392257-8c9f-4f36-a806-26e497e91d7e)
-## Foundational Events 
-## Relationship Histories
-## Motivations & Secrets 
+
+## Religion 
+- Worship is a two way street that provides power to both the society and the forest
+- Pantheon of Mother Tree and four Forest Spirits
+- Each town held one of the spirits as their patron, localizing the culture and roles
+- The patron spirits are connected to the resources and characteristics most abundant to the region
+- Besides elemental truths, the forest spirits also carry traits that their respective worshippers reflect, such as bravery, intelligence, care, etc.
+- For an in-depth look at the societies religious beliefs, refer to Spirits & their Mythology 
+# Foundational Events 
+# Relationship Histories
+# Motivations & Secrets 
