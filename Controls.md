@@ -9,11 +9,6 @@ Then there's the **character controller**, the component that translates player 
 
 In sum, control systems in game development are not just about translating player input into game actions; they are about creating an intuitive, immersive, and engaging experience that keeps players deeply connected to the game world. As we explore these systems further, we will delve into the nuances of their design and implementation, unraveling the art and science that make them an indispensable part of game development.
 
-```mermaid
-graph TD;
-    A[Player Input] --> B[Input System]
-  
-```
 </details>
 
 - This diagram shows a simplified flow of how the different control systems interact.
