@@ -23,7 +23,7 @@ Each of these elements plays a role in defining the visual and aesthetic experie
 ## Contents (link to pages)
 ### [UI Concepts](https://github.com/syddyd/Tree-Platformer/wiki/UI-Concepts) 
 ### [Character Concepts ](https://github.com/syddyd/Tree-Platformer/wiki/Character-Concepts)
-### Location Concepts
+### [Location Concepts ](https://github.com/syddyd/Tree-Platformer/wiki/Location-Concepts)
 ### Prop Concepts 
 ### Other Concepts
 ### Audio
