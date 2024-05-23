@@ -1,5 +1,7 @@
-<aside>
-<img src="/icons/info-alternate_gray.svg" alt="/icons/info-alternate_gray.svg" width="40px" /> This section describes the key motivations that make players start the game and keep them coming back. There are many ways such motivations can be achieved, for example:
+<details>
+  <summary><b>About this Section</summary>
+
+[ℹ](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) This section describes the key motivations that make players start the game and keep them coming back. There are many ways such motivations can be achieved, for example:
 
 - **Gameplay Mechanics**: A game with mechanics that feel satisfying are a great method of creating motivation by making these mechanics snappy and visceral through the use of efficient and intuitive controls, sound effects, and world interactions. Minecraft is a great example for this as its survival and crafting mechanics are simple but effective and very satisfying to use.
 - **Narrative and Storytelling**: A compelling story can greatly enhance the gaming experience, providing context for the gameplay and motivating players to progress to see how the story unfolds.
@@ -63,4 +65,6 @@ sequenceDiagram
     end
 ```
 
-</aside>
+</details>
+
+## Functional Requirements 
