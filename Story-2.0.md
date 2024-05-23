@@ -51,7 +51,7 @@ Writing for games is a dynamic and iterative process that requires a good balanc
 ### [Springboards](https://github.com/syddyd/Tree-Platformer/wiki/Springboards)
 ### [Premise](https://github.com/syddyd/Tree-Platformer/wiki/Premise)
 ### [Synopsis](https://github.com/syddyd/Tree-Platformer/wiki/Synopsis)
-### Setting 
+### [Setting](https://github.com/syddyd/Tree-Platformer/wiki/Setting-2.0) 
 ### Themes
 ### Plot Breakdown
 ### Backstory
