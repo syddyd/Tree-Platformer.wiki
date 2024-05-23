@@ -1,4 +1,4 @@
-**GDD Contents**
+**GDD Table of Contents**
 * [Home](https://github.com/syddyd/Tree-Platformer/wiki)
 * [Overview](https://github.com/syddyd/Tree-Platformer/wiki/Overview)
 * [Design Document](https://github.com/syddyd/Tree-Platformer/wiki/Design-Document)
