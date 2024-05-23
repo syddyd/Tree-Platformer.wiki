@@ -19,4 +19,4 @@ Overall, gameplay is what defines a game and differentiates it from other forms 
 
 ## Contents (link to pages)
 ### [Gameplay Motivations](https://github.com/syddyd/Tree-Platformer/wiki/Gameplay-Motivations)
-### Gameplay loops
+### [Gameplay Loops](https://github.com/syddyd/Tree-Platformer/wiki/Gameplay-Loops)
