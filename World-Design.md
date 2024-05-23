@@ -8,6 +8,7 @@
     - **Open World vs. Structured Access**: The game can be designed as an open world (sandbox style), where players can explore freely from the start, or have a more structured approach, where certain areas are unlocked as the player progresses. The choice here affects how players interact with the game world and can dictate the pace and style of the game.
     - **Linear vs. Non-linear Progression**: The game could be designed with a linear progression, where players move through the world or levels in a predefined sequence, or it could offer non-linear progression, where players have the choice to explore and progress through different areas in an order of their choosing. This decision impacts the narrative structure and player agency.
     - **Level Structure and Progression**: The structure of levels and how they are unlocked plays a significant role. This could be a traditional linear model, a branching structure where player choices determine the next accessible level, or even a pyramid-like structure where players start at a single point and progressively have more choices. The design can influence the replayability and player engagement, as it dictates how the game unfolds for the player.
+    - **A non-linear level structure**
         
         
         ```mermaid
@@ -46,7 +47,9 @@
         ```
         
     
-    Each of these aspects of the technical world structure has implications for the game's design, performance, and player experience. The choice between a naturally streaming world and one with loading screens, the degree of freedom in exploration, and the level progression system must align with the game's overall design philosophy, narrative structure, and technical capabilities. These decisions shape how players interact with and perceive the game world, making them fundamental to the game's success.
+A pyramid-like level structure [⬆](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal)
+
+Each of these aspects of the technical world structure has implications for the game's design, performance, and player experience. The choice between a naturally streaming world and one with loading screens, the degree of freedom in exploration, and the level progression system must align with the game's overall design philosophy, narrative structure, and technical capabilities. These decisions shape how players interact with and perceive the game world, making them fundamental to the game's success.
     
 - **Environment Creation**: The primary step is designing varied and detailed environments. This includes crafting diverse terrains and landscapes such as forests, deserts, mountains, and urban settings. Each area should have its unique aesthetic and feel to contribute to the overall atmosphere of the game.
 - **Biome Design**: Different biomes provide varied gameplay experiences and visual diversity. Designing biomes involves considering ecological aspects like flora and fauna, terrain types, and climate conditions. Each biome should offer unique opportunities and challenges to the player.
@@ -60,4 +63,7 @@
 
 Overall, world design in game development is about creating a cohesive, visually stunning, and engaging environment that enhances the gameplay experience and immerses players into the game's universe.
 
-</aside>
+</details>
+
+## Contents (link to pages)
+### Prototype Scene
