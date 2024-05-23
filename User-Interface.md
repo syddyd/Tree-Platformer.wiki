@@ -5,5 +5,5 @@
 
 </details>
 
-## Contents (link to pages)
-### View Structure
+## Contents 
+### [View Structure](https://github.com/syddyd/Tree-Platformer/wiki/View-Structure)
