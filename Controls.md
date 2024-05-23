@@ -8,26 +8,6 @@ Equally important is the **camera control system**. It determines the player's p
 Then there's the **character controller**, the component that translates player inputs into character actions. It is the core of player-character interaction, dictating how characters move, jump, interact with objects, or perform special abilities. The character controller must be fluid and responsive, ensuring that player commands are translated into character actions in a way that feels natural and responsive.
 
 In sum, control systems in game development are not just about translating player input into game actions; they are about creating an intuitive, immersive, and engaging experience that keeps players deeply connected to the game world. As we explore these systems further, we will delve into the nuances of their design and implementation, unraveling the art and science that make them an indispensable part of game development.
-
-
-        ```mermaid
-        graph TD
-            L1(Level 1)
-            L1 --> L2_1(Level 2 - 1)
-            L1 --> L2_2(Level 2 - 2)
-            L2_1 --> L3_1(Level 3 - 1)
-            L2_1 --> L3_2(Level 3 - 2)
-            L2_2 --> L3_3(Level 3 - 3)
-            L2_2 --> L3_4(Level 3 - 4)
-            L3_1 --> L4_1(Level 4 - 1)
-            L3_1 --> L4_2(Level 4 - 2)
-            L3_2 --> L4_3(Level 4 - 3)
-            L3_2 --> L4_4(Level 4 - 4)
-            L3_3 --> L4_5(Level 4 - 5)
-            L3_3 --> L4_6(Level 4 - 6)
-            L3_4 --> L4_7(Level 4 - 7)
-            L3_4 --> L4_8(Level 4 - 8)
-        ```
         
 </details>
 
