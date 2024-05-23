@@ -1,9 +1,3 @@
-# Overview
-- Worship is a two way street that provides power to both the society and the forest
-- Pantheon of Mother Tree and four Forest Spirits
-- Each town held one of the spirits as their patron, localizing the culture and roles
-- The patron spirits are connected to the resources and characteristics most abundant to the region
-- Besides elemental truths, the forest spirits also carry traits that their respective worshippers reflect, such as bravery, intelligence, care, etc.
 # Spirits 
 ## Spirit of the Harvest
 - Responsible for all the plant growth in the forest 
