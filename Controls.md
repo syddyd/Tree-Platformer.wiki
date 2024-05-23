@@ -26,5 +26,5 @@ graph TD;
 
 ## Contents (link to pages)
 ### [Input System](https://github.com/syddyd/Tree-Platformer/wiki/Input-System)
-### Camera Controller 
+### [Camera Controller](https://github.com/syddyd/Tree-Platformer/wiki/Camera-Controller) 
 ### Character Controller 
