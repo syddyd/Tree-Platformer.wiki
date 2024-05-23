@@ -7,4 +7,4 @@
 ## Contents (link to pages)
 ### [Brainstorming](https://github.com/syddyd/Tree-Platformer/wiki/Brainstorming)
 ### [Research](https://github.com/syddyd/Tree-Platformer/wiki/Research)
-### Ideas
+### [Ideas](https://github.com/syddyd/Tree-Platformer/wiki/Ideas)
