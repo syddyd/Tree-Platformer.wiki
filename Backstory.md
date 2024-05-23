@@ -19,6 +19,11 @@ When used effectively, backstory enriches the narrative, providing a deeper cont
 
 ## Characters' Past
 ## World-building Details
+### Government 
+- _How did the government come into power? What does it do_
+
+### Technology 
+- What is social development? Does development matter if we are putting others in jeopardy (exploitation). Can you have progress and balance at once or must you give up one?
 ## Foundational Events 
 ## Relationship Histories
 ## Motivations & Secrets 
