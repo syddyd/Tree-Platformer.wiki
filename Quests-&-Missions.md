@@ -33,5 +33,5 @@ The key to designing intriguing quests is to keep the player engaged through com
 </details>
 
 ## Contents (link to pages)
-## [🌐](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) Quest List
+## [🌐](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) [Quest List ](https://github.com/syddyd/Tree-Platformer/wiki/Quest-List)
 ## [📍](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) Mission List
