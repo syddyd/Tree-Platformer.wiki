@@ -23,3 +23,12 @@
 
 </details>
 
+### Main Quest
+
+| # Stage | Name | Summary | Initiation | Quest Giver(s) | Location(s) | Prerequisite(s) | Reward(s) |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+
+
+
