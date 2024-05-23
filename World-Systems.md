@@ -68,7 +68,6 @@ Overall, world design in game development is about creating a cohesive, visually
 This is a metroidvania style game with utility gated exploration and guided non linear progression. This means that the player will have several permanent upgrades available to them throughout the game that allow them to interact with the map in different ways and progress. Power and abilities are directly connected to the payers connection to the environment. We should give the player temporary work arounds for some areas, and then give them the permanent upgrade.
 
 # Contents (link to pages)
-## Prototype Scene
 ## Dynamic weather system
 ## 3d lighting effects 
 - Look at Graveyard keeper
@@ -79,3 +78,10 @@ This is a metroidvania style game with utility gated exploration and guided non 
 - Player could save by finding a spiritual resting place, where they would maybe find a special plant that heals their ills
 ## Environment 
 - Parallax scrolling
+## Quest System 
+- Elden ring quest formula where characters share their story and mention something vague you should investigate.
+- Journal mechanic makes note of quest hint next to the notes about that NPC, so it's not directly a quest but something the player might have interest over
+## Journal System
+- Journal works to note key information about the NPCs, enemies, and environments you encounter
+- It can update depending on x amount of times you've interacted with the subject
+- It can also note quest hints for the player 
