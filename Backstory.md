@@ -43,7 +43,7 @@ As of recent, the forest that used to be peaceful has become increasingly danger
 - Each town held one of the spirits as their patron, localizing the culture and roles
 - The patron spirits are connected to the resources and characteristics most abundant to the region
 - Besides elemental truths, the forest spirits also carry traits that their respective worshippers reflect, such as bravery, intelligence, care, etc.
-- For an in-depth look at the societies religious beliefs, refer to Spirits & their Mythology 
+- For an in-depth look at the societies religious beliefs, refer to [Spirits & their Mythology](https://github.com/syddyd/Tree-Platformer/wiki/Spirits-&-their-Mythology) 
 # Foundational Events 
 # Relationship Histories
 # Motivations & Secrets 
