@@ -18,5 +18,5 @@ In summary, character design in game development involves a comprehensive approa
 
 </details>
 
-## Contents 
+## Contents (link to pages)
 ### AI
