@@ -9,6 +9,7 @@
 * [Planning](https://github.com/syddyd/Tree-Platformer/wiki/Planning)
 * [Reference](https://github.com/syddyd/Tree-Platformer/wiki/Reference)
 * [Scrap](https://github.com/syddyd/Tree-Platformer/wiki/Scrap)
+* [Press Kit](https://github.com/syddyd/Tree-Platformer/wiki/Press-Kit)
 * [Setting](https://github.com/syddyd/Tree-Platformer/wiki/Setting)
   * [History](https://github.com/syddyd/Tree-Platformer/wiki/History)
   * [Religion](https://github.com/syddyd/Tree-Platformer/wiki/Religion)
