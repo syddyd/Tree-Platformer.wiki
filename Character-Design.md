@@ -18,5 +18,5 @@ In summary, character design in game development involves a comprehensive approa
 
 </details>
 
-## Contents (link to pages)
-### AI
+## Contents 
+### [AI](https://github.com/syddyd/Tree-Platformer/wiki/AI)
