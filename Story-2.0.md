@@ -47,7 +47,7 @@ Writing for games is a dynamic and iterative process that requires a good balanc
 
 ## Contents
  
-### Tagline
+### [Tagline](https://github.com/syddyd/Tree-Platformer/wiki/Tagline)
 ### Springboards
 ### Premise
 ### Synopsis
