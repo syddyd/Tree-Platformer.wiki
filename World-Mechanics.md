@@ -68,6 +68,7 @@ Overall, world design in game development is about creating a cohesive, visually
 This is a metroidvania style game with utility gated exploration and guided non linear progression. This means that the player will have several permanent upgrades available to them throughout the game that allow them to interact with the map in different ways and progress. Power and abilities are directly connected to the payers connection to the environment. We should give the player temporary work arounds for some areas, and then give them the permanent upgrade.
 
 # Contents 
+- A good metroidvania should make the player feel like the master of the world you designed (by late game of course)
 ## Towns 
 - Should allow for mobility but use man-man tech
   - Springs
