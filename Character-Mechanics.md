@@ -28,3 +28,4 @@ In summary, character design in game development involves a comprehensive approa
 - **_Should first boss be fought before or after acquiring first skill?_**
   - _If before, should skill be reward for winning the boss_
   - _Should skills be acquired through exploration, defeating bosses, puzzles, or all of the above?_
+- The bosses attacks and movement should encourage the player to use whatever skill they've unlocked (dash/double jump/wall climb/etc)
