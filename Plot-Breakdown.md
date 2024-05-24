@@ -26,3 +26,5 @@ Typical plot points that are part of a plot breakdown are:
 ## Character Development 
 ## Major Themes 
 ## Significant Subplots 
+### Player can incite a strike/revolution of the miners in the Mining town 
+- This leads the Guild leader to get even more mad at the player for disrupting the Guild's interest, which culminates in being thrown off the tree 
