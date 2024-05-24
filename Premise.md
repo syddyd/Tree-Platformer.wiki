@@ -6,3 +6,5 @@ A well-articulated premise typically includes an indication of the protagonist, 
 The premise is crucial because it provides a guideline for the narrative and helps to maintain focus and coherence throughout the story. It's what intrigues the audience and invites them into the world of the story, setting expectations for the kind of journey they're about to embark on. Writers often use the premise as a tool to pitch their story to publishers, agents, or in summaries for potential readers. The premise should not reveal the ending or specific plot twists.
 
 </details>
+
+- Should it have multiple ending?
