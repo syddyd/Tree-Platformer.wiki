@@ -22,3 +22,9 @@ In summary, character design in game development involves a comprehensive approa
 ## [AI](https://github.com/syddyd/Tree-Platformer/wiki/AI)
 ## [Player Character](https://github.com/syddyd/Tree-Platformer/wiki/Player-Character)
 ## NPC Dialogue System 
+## First Boss
+- The blueprint for how other bosses function
+- The mechanics of the boss will inform which ability the player will need to unlock to fight it 
+- **_Should first boss be fought before or after acquiring first skill?_**
+  - _If before, should skill be reward for winning the boss_
+  - _Should skills be acquired through exploration, defeating bosses, puzzles, or all of the above?_
