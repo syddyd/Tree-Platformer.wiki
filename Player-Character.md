@@ -33,6 +33,7 @@ Power and abilities are directly connected to the payers connection to the envir
 - Vine swinging as a workaround, grappling hook as a permanent solution
 
 ### Double jump
+- Double jump is for vertical movement when you don't have a wall
 - Press jump button a second time to jump mid-air
 
 ### Wall jump/slide 
