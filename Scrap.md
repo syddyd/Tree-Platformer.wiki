@@ -15,3 +15,5 @@
 Including a scrap section in a GDD is beneficial as it preserves the history of the game’s development process, provides a repository of ideas that might be revisited later, and serves as a learning tool for the team to understand and reflect on their design decisions
 
 </details>
+
+[Backstory](https://github.com/syddyd/Tree-Platformer/wiki/Backstory)
