@@ -45,12 +45,30 @@ Writing for games is a dynamic and iterative process that requires a good balanc
 
 </details>
 
-## Contents
+# Contents
  
-### [Springboards](https://github.com/syddyd/Tree-Platformer/wiki/Springboards)
-### [Premise](https://github.com/syddyd/Tree-Platformer/wiki/Premise)
-### [Synopsis](https://github.com/syddyd/Tree-Platformer/wiki/Synopsis)
-### [Setting](https://github.com/syddyd/Tree-Platformer/wiki/Setting) 
-### [Themes](https://github.com/syddyd/Tree-Platformer/wiki/Themes)
-### [Plot Breakdown](https://github.com/syddyd/Tree-Platformer/wiki/Plot-Breakdown)
-### [Backstory](https://github.com/syddyd/Tree-Platformer/wiki/Backstory)
+## Springboard
+<details>
+  <summary><b>About this Section</summary>
+
+[ℹ](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) A springboard refers to an initial idea, concept, situation, or set of circumstances that acts as a catalyst for the plot of a story. It's the launching point from which the narrative unfolds or the central idea that propels the story forward. Springboards are crucial in creating an engaging and dynamic plot, as they provide the basic foundation and direction for the story.
+In many cases, a springboard can be a specific event, a character's decision, a conflict, a setting, or even a question that the story seeks to explore. It sets the stage for the characters' actions and reactions, driving the narrative towards its conclusion. For example, in a mystery novel, the discovery of a hidden letter might serve as a springboard that leads to the unraveling of a family secret. In science fiction, a springboard could be the invention of a new technology that changes the course of human history.
+A well-crafted springboard not only initiates the story but also hooks the reader's interest, making them curious to know what happens next. It's a fundamental element in storytelling that helps to give the narrative a focused direction and purpose.
+
+</details>
+
+## Premise
+<details>
+  <summary><b>About this Section</summary>
+
+[ℹ](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) A premise is the foundational idea or underlying concept upon which a story is built. It's a basic statement that outlines the main situation, conflict, or theme of the narrative. The premise serves as the starting point for the plot, setting the stage for character development, story arcs, and thematic exploration.
+A well-articulated premise typically includes an indication of the protagonist, the primary conflict or challenge they face, and a hint at what is at stake. It's more than just a setting or scenario; it's a proposition that suggests a direction the story will take and the changes that might occur. For instance, a premise might be "An aging detective comes out of retirement to solve one last case, discovering a personal connection to the crime that challenges his sense of justice."
+The premise is crucial because it provides a guideline for the narrative and helps to maintain focus and coherence throughout the story. It's what intrigues the audience and invites them into the world of the story, setting expectations for the kind of journey they're about to embark on. Writers often use the premise as a tool to pitch their story to publishers, agents, or in summaries for potential readers. The premise should not reveal the ending or specific plot twists.
+
+</details>
+
+## [Synopsis](https://github.com/syddyd/Tree-Platformer/wiki/Synopsis)
+## [Setting](https://github.com/syddyd/Tree-Platformer/wiki/Setting) 
+## [Themes](https://github.com/syddyd/Tree-Platformer/wiki/Themes)
+## [Plot Breakdown](https://github.com/syddyd/Tree-Platformer/wiki/Plot-Breakdown)
+## [Backstory](https://github.com/syddyd/Tree-Platformer/wiki/Backstory)
