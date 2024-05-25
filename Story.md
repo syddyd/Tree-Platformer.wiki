@@ -46,7 +46,9 @@ Writing for games is a dynamic and iterative process that requires a good balanc
 </details>
 
 # Contents
- 
+- When boss fights end, the creature is cleansed and you can see the spirit become its original self before disappearing 
+- Scripted scene of troops fighting the forest beasts --> player choice
+- In the Capital, player can see more shops (non-interactable ones) displaying "technological" weapons encouraging people to buy them to hunt in the forest 
 ## Springboard
 <details>
   <summary><b>About this Section</summary>
