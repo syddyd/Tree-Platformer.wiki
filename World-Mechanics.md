@@ -91,3 +91,4 @@ This is a metroidvania style game with utility gated exploration and guided non 
 - Journal works to note key information about the NPCs, enemies, and environments you encounter
 - It can update depending on x amount of times you've interacted with the subject
 - It can also note quest hints for the player 
+## Quest System
