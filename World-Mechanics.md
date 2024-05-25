@@ -69,6 +69,7 @@ This is a metroidvania style game with utility gated exploration and guided non 
 
 # Contents 
 - A good metroidvania should make the player feel like the master of the world you designed (by late game of course)
+- Many souls games function as metroidvanias
 ## Towns 
 - Should allow for mobility but use man-man tech
   - Springs
@@ -88,4 +89,7 @@ This is a metroidvania style game with utility gated exploration and guided non 
 - Journal works to note key information about the NPCs, enemies, and environments you encounter
 - It can update depending on x amount of times you've interacted with the subject
 - It can also note quest hints for the player 
+
 ## Quest System
+## Monetary/XP system
+- Can gain XP by studying Murals?
