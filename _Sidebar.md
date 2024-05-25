@@ -4,7 +4,7 @@
 * [Design Document](https://github.com/syddyd/Tree-Platformer/wiki/Design-Document)
   * [Worldbuilding](https://github.com/syddyd/Tree-Platformer/wiki/Worldbuilding)
   * [Narrative](https://github.com/syddyd/Tree-Platformer/wiki/Narrative)
-  * [Game Design](https://github.com/syddyd/Tree-Platformer/wiki/Game-Design)
+  * [Design & Systems](https://github.com/syddyd/Tree-Platformer/wiki/Design-&-Systems)
   * [Technical](https://github.com/syddyd/Tree-Platformer/wiki/Technical)
   * [Artwork](https://github.com/syddyd/Tree-Platformer/wiki/Artwork)
 * [Planning](https://github.com/syddyd/Tree-Platformer/wiki/Planning)
