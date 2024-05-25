@@ -71,4 +71,3 @@ The premise is crucial because it provides a guideline for the narrative and hel
 ## [Setting](https://github.com/syddyd/Tree-Platformer/wiki/Setting) 
 ## [Themes](https://github.com/syddyd/Tree-Platformer/wiki/Themes)
 ## [Plot Breakdown](https://github.com/syddyd/Tree-Platformer/wiki/Plot-Breakdown)
-## [Backstory](https://github.com/syddyd/Tree-Platformer/wiki/Backstory)
