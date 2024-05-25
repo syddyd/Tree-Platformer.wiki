@@ -5,7 +5,7 @@
 </details>
 
 # Contents (to be linked to pages)
-## [📖](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) [Story](https://github.com/syddyd/Tree-Platformer/wiki/Story-2.0)
+## [📖](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) [Story](https://github.com/syddyd/Tree-Platformer/wiki/Story)
 ## [👤](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) [Characters](https://github.com/syddyd/Tree-Platformer/wiki/Characters)
 ## [🎯](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) [Quests](https://github.com/syddyd/Tree-Platformer/wiki/Quests)
 ## [Narrative Scripts](https://github.com/syddyd/Tree-Platformer/wiki/Narrative-Scripts) 
