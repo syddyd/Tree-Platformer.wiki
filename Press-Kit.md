@@ -38,6 +38,7 @@ Remember, when sending out your press kit, personalize your communication for ea
 
 </details>
 
+## Tagline](https://github.com/syddyd/Tree-Platformer/wiki/Tagline)
 ## Teaser 
 ## Game Overview
 - **Title**
