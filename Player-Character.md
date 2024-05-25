@@ -22,9 +22,12 @@
 
 # Movement System
 ## Base Movement
-- No stamina bar for traversal could be an upgrade, but could depend on how that affects movement mechanic smoothness, as I don't want that compromised
-- You can slow down if you fall from too high (or take fall damage) but you can parry/roll to avoid stagger/damage
-- Movement should feel rhythmic, you time things right you can move faster and more effectively
+- Should feel flowy but not too floaty
+   - Medium speed rise with good amount of  hang time with faster descent to give weight 
+- No fall damage, can do a smash fall (deadcells)
+- There should be a learning curve to use the movement most effectively --> still fun if player doesn't put in time to engage with the movement sytem, but rewarding if used effectively, giving player satisfaction and sense of accomplishment 
+- Sprint button or no?
+### Coyote Timing
 
 ## Upgrades
 ### Magic vine
