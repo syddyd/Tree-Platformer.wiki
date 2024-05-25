@@ -31,5 +31,5 @@ There should be at least two biomes connected to each town, one adjacent to it, 
 ## Forest Town (starting area)
 - Connected to two biomes, one is separated by falling tree 
 - Player can explore the area prior to tree falling, giving the player the panic of missing what was there, making them connect even more with the loss of the tree
-- Player can still explore that biome in late game but part of it has become destroyed and much more difficult to navigate with high level enemies (the worse the forest is doing, the more corrupted it becomes)
+- Player can still explore that biome in late game but part of it has become destroyed and much more difficult to navigate with high level enemies (the worse the forest is doing, the more corrupted it becomes) (move to narrative)
  
