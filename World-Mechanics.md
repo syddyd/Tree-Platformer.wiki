@@ -77,9 +77,6 @@ This is a metroidvania style game with utility gated exploration and guided non 
 ## Dynamic weather system
 ## 3d lighting effects 
 - Look at Graveyard keeper
-## Choices Matter
-- Multiple endings --> once you destroy the disease you can --> try to destroy the trees as they are punishing you and unlock secret tree boss that leads to world destruction
--  You can choose the trees and fight against the government to rebuild society
 ## Save System
 - Player could save by finding a spiritual resting place, where they would maybe find a special plant that heals their ills
 ## Environment 
