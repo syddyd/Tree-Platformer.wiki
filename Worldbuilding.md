@@ -4,4 +4,4 @@
 ## [🐉](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) [Creatures](https://github.com/syddyd/Tree-Platformer/wiki/Creatures)
 ## [🌳](https://apps.timwhitlock.info/emoji/tables/unicode#emoji-modal) [Locations](https://github.com/syddyd/Tree-Platformer/wiki/Locations)
 ## [Religion](https://github.com/syddyd/Tree-Platformer/wiki/Religion) 
-## Government 
+## [Government](https://github.com/syddyd/Tree-Platformer/wiki/Government) 
