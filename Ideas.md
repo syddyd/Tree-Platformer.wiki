@@ -2,5 +2,5 @@
 
 | Idea  | Description | Group |
 | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  |
+| Rain  | we could add a "random" rain event. could be simply an artistic/aesthetic event, but we could also consider having impact on gameplay (ex: diminished visibility) | Art ; Systems  |
 | Content Cell  | Content Cell  | Content Cell  |
