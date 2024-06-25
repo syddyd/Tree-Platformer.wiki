@@ -2,5 +2,5 @@
 
 | Idea  | Description | Group |
 | ------------- | ------------- | ------------- |
-| Rain  | we could add a "random" rain event. could be simply an artistic/aesthetic event, but we could also consider having impact on gameplay (ex: diminished visibility) | [Artwork](https://github.com/syddyd/Tree-Platformer/wiki/Artwork) ; [Design & Systems](https://github.com/syddyd/Tree-Platformer/wiki/Design-&-Systems)  |
-| Content Cell  | Content Cell  | Content Cell  |
+| Rain  | we could add a "random" rain event. could be simply an artistic/aesthetic event, but we could also consider having impact on gameplay (ex: diminished visibility) | [Artwork](https://github.com/syddyd/Tree-Platformer/wiki/Artwork) ; [Design & Systems](https://github.com/syddyd/Tree-Platformer/wiki/Design-&-Systems) |
+| Climbing/Swinging on vines  | Vines would allow us to work on the physics and mechanics that would be applied when implementing the grappling hook, but without having to worry about aiming mechanics and hook animations. The traversal through singing ias then limited but still existend throughout the game, and the grappling hook will enable the player to perform swinging movement without having to dsepend on vines. Grappling hook would be a late game update, so vines would be good for the demo since its early game  | [Artwork](https://github.com/syddyd/Tree-Platformer/wiki/Artwork) ; [Design & Systems](https://github.com/syddyd/Tree-Platformer/wiki/Design-&-Systems)  |
