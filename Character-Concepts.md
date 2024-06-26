@@ -4,3 +4,27 @@
   <summary><b>Player Character</summary>
 
 </details>
+
+## Enemies 
+- Spiky isopod
+- Frog
+- Opossum
+- Greater glider 
+- Silky Anteater
+- Shrew (blind enemy?)
+- Pyrenean desman has a funny snout
+- Bats (in dark areas of the forest)
+- White Bat 
+- Western tarsier 
+- Siamang gibbon
+- Orangutan (boss?)
+- Bear (boss?)
+- Porcupine
+
+## Gods 
+- Birutang
+- Roosevelt Elk/ Mountain goat
+
+## Passive NPCs
+- Beaver
+-  
