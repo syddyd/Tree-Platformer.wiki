@@ -1,6 +1,5 @@
 **GDD Table of Contents**
 * [Home](https://github.com/syddyd/Tree-Platformer/wiki)
-* [Overview](https://github.com/syddyd/Tree-Platformer/wiki/Overview)
 * [Design Document](https://github.com/syddyd/Tree-Platformer/wiki/Design-Document)
   * [Worldbuilding](https://github.com/syddyd/Tree-Platformer/wiki/Worldbuilding)
   * [Narrative](https://github.com/syddyd/Tree-Platformer/wiki/Narrative)
