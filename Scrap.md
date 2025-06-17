@@ -16,5 +16,5 @@ Including a scrap section in a GDD is beneficial as it preserves the history of 
 
 </details>
 
-[Backstory](https://github.com/syddyd/Tree-Platformer/wiki/Backstory)
-[Overview tables](https://github.com/syddyd/Tree-Platformer/wiki/Overview)
+* [Backstory](https://github.com/syddyd/Tree-Platformer/wiki/Backstory)
+* [Overview tables](https://github.com/syddyd/Tree-Platformer/wiki/Overview)
